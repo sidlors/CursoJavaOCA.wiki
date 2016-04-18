@@ -26,13 +26,4 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 
 ![](http://snag.gy/Kk4Xu.jpg)
 
-* 1	Análisis
-* 2	Diseño
-* 3	Desarrollo
-* 4	Prueba
-* 5	Implementación
-* 6	Mantenimiento
-* 7	Fin-de-vida (EOL) 
-
-
 
