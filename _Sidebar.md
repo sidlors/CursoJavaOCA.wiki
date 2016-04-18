@@ -1,6 +1,6 @@
 ##Temario
 
-###[Index](fundamentals-of-the-java-programming-language-sl-110)
+###[Index](https://github.com/sidlors/CursoJavaOCA/wiki)
 ###[Lesson1](Modulo-1)
 ###[Lesson2](Modulo-2)
 ###[Apendice A Bibliografia](Apendice-A-(Bibliografia))
