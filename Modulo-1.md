@@ -92,14 +92,15 @@ Estructurar Clases
 
 ##Reglas de codificacion de un archivo fuente .java que se deben aprender :eyes: 
 
-* If you have a package statement, it must be the first “code” line in the source file (you can have comments above it though).
-* If you have any import statements, they must come after the package statement (or at the start of the file if there is no package statement) and must come before the class declaration.
-* Package and import statements will apply to all classes in the source file, whether you like it or not.
-* A source file can only have one package statement, but you can have as many imports as you require.
-* A source code can only have one public class.
-* A file can have more than one non-public class; for example you can declare private inner classes, this might be useful if you have a POJO that is exclusively used in your class.
-* If the source file contains a public class, the name of the source file must match (in my example above, since I have a public class called MonkeySniffer, the source file must be named MonkeySniffer.java).
-* If your source file doesn’t have a public class, i.e., it has only private classes, then there are no naming restrictions on the source file.
+
+* Si la clase esta en un paquete particular, la sentencia *package* debe ser la primera línea de "código" (ya que puede tener comentarios antes) en el archivo fuente. 
+* Si se declaran de importación (*import*), que deben venir después de la sentencia de package (o al comienzo del archivo si no existe una sentencia de paquete) y debe venir antes de la declaración de la clase. 
+* Paquete de declaraciones de importación y se aplicarán a todas las clases en el archivo de origen, si te gusta o no. 
+* Un archivo fuente sólo puede tener una sentencia de package, pero puede tener tantas imports como sea necesario. 
+* Un código fuente sólo puede tener una clase pública. 
+* Un archivo puede tener más de una clase que no es pública; por ejemplo, se puede declarar las clases internas privadas, esto podría ser útil si tiene un POJO que se utiliza exclusivamente en su clase. 
+* Si el archivo de fuente contiene una clase pública, el nombre del archivo de fuente debe coincidir (en mi ejemplo anterior, ya que tengo una clase pública denominada MonkeySniffer, el archivo de origen debe ser nombrado MonkeySniffer.java). 
+* Si el archivo de fuente no tiene una clase pública, es decir, que sólo cuenta con clases particulares, entonces no hay restricciones de nomenclatura en el archivo de origen.
 
 
 ###Ejemplo
