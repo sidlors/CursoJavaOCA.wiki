@@ -74,4 +74,12 @@ Un primer diagrama, El diagrama de Clases
 ###Codificando La solución
 
 
+Estructurar Clases
 
+
+* La declaración de la clase 
+* Declaraciones e inicialización de los atributos de la variable (opcional) 
+* Métodos (opcional) 
+* Comentarios (opcional) 
+
+![](http://snag.gy/oj4at.jpg)
