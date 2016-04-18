@@ -1,6 +1,6 @@
 #JAVA
 
-##El path Que plantea Oracle Java
+##El path Oracle Java
 
 ![](http://snag.gy/0mHAi)
 
