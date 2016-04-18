@@ -79,9 +79,11 @@ _______________________________________________________________
 
 ##Codificacion de la solución
 
+Palabras reservadas ([Su uso aqui](ApendiceB))
+
+![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
+
 Existe [convensiones de codificacion de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
-
-
 
 
 
