@@ -79,13 +79,89 @@ _______________________________________________________________
 
 ##Codificacion de la solución
 
-Palabras reservadas ([Su uso aqui](ApendiceB))
+Palabras reservadas 
+
+Java define una serie de palabras para la identificación de operaciones, métodos, clases etc con el fin de que el compilador pueda entender los procesos que se están desarrollando... estas palabras no pueden ser usadas por el desarrollador para nombres de métodos, variables, clases entre otras, pues como se mencionó cada una tiene un objetivo dentro del lenguaje ([Su uso aqui](ApendiceB))
 
 ![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
 Existe [convensiones de codificacion de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
 
+###Convenciones Clases e Interfaces.
 
+La primer letra debe ser mayúscula Utiliza nomenclatura nombreClase
+
+Para las clases, los nombres deben de ser sustantivos (Sujeto) y van después de la palabra reservada class
+Para las interfaces, los nombres deben de ser adjetivos (Califica el sustantivo) y van después de la palabra reservada interface
+
+Ej: 
+```java
+class Persona{}
+...
+class  ClasePrincipal{}
+...
+class  VentanaRegistro{}
+...
+interface ActionListener{}
+...
+interface MouseInputListener{}
+```
+
+###Convenciones en Paquetes.
+
+Los paquetes deben ser escritos todo en minúscula. 
+Van después de la palabra reservada package 
+Si se van a usar paquetes dentro de otros paquetes, se unen mediante un punto (.)  y finalizan con ;
+
+Ej:  
+```java
+package ventanas;
+package vo;
+package dao; 
+package imagenes.iconos;
+```
+
+###Convenciones en Métodos.
+
+En los métodos La primer letra debe ser minúscula Utiliza nomenclatura nombreMetodo
+Los nombres deben conformarse por el par verbo + sustantivo
+el nombre va después del tipo de método (void, int, double, String)
+al finalizar el nombre del método debe indicarse mediante paréntesis con o sin argumentos ()
+
+Ej:  
+```java
+void miMetodo()
+int sumaEnteros(int a, int b)  
+Sting mensaje(String saludo) 
+boolean retornaPermisos(int tipoUsuario)
+```
+
+###Convenciones en Variables.
+
+Las variables  La primer letra debe ser minúscula Utiliza nomenclatura nombreVariable
+el nombre va después del tipo de dato (int, String, double, boolean) Es recomendable utilizar nombres con un significado explícito, y en lo posible, cortos
+
+Ej:  
+```java
+int edad
+String nombre
+String direccionResidencia
+boolean resultadoPrueba
+```
+
+###Convenciones en Constantes.
+
+En las constantes todas las letras de cada palabra deben estar en mayúsculas
+Se separa cada palabra con un _
+se declaran similar a las variables, con la diferencia de que el tipo de dato va después de la palabra reservada final.
+
+Ej:  
+```java
+final int EDAD
+final String CODIGO_CIUDAD
+final double PI
+```
+###Archivo de Codigo Fuente de Java
 
 Estructurar Clases
 
