@@ -27,3 +27,33 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 ![](http://snag.gy/Kk4Xu.jpg)
 
 
+###El trabajo de Realizar una solucion de Software
+
+![](http://snag.gy/yslIy.jpg)
+
+
+El analisis de una solución
+
+![](http://snag.gy/icOGm.jpg)
+
+El Dominio del Problema
+
+
+![](http://snag.gy/nk7St.jpg)
+
+Identificacion de las bastracciones (clases) :+1:
+
+![](http://snag.gy/8PUNT.jpg) 
+
+Identificacion y relaciones de las Abstracciones Analizadas
+
+![](http://snag.gy/mpbnc.jpg)
+
+Identificacion de Atributos relevantes de las Abstracciones Analizadas
+
+!()[http://snag.gy/a9J5F.jpg]
+
+Modelado Standard
+
+![](http://snag.gy/da76K.jpg)
+
