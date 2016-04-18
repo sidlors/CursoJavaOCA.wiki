@@ -56,7 +56,7 @@ Identificacion y relaciones de las abstracciones analizadas
 
 Identificacion de Atributos relevantes de las abstracciones analizadas
 
-!()[http://snag.gy/a9J5F.jpg]
+![](http://snag.gy/a9J5F.jpg)
 
 Documentacion (Modelado Standard)
 
