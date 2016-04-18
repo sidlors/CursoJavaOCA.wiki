@@ -88,3 +88,47 @@ Estructurar Clases
 * Comentarios (opcional) 
 
 ![](http://snag.gy/oj4at.jpg)
+
+
+##Reglas de codificacion de un archivo fuente .java que se deben aprender :eyes: 
+
+* If you have a package statement, it must be the first “code” line in the source file (you can have comments above it though).
+* If you have any import statements, they must come after the package statement (or at the start of the file if there is no package statement) and must come before the class declaration.
+* Package and import statements will apply to all classes in the source file, whether you like it or not.
+* A source file can only have one package statement, but you can have as many imports as you require.
+* A source code can only have one public class.
+* A file can have more than one non-public class; for example you can declare private inner classes, this might be useful if you have a POJO that is exclusively used in your class.
+* If the source file contains a public class, the name of the source file must match (in my example above, since I have a public class called MonkeySniffer, the source file must be named MonkeySniffer.java).
+* If your source file doesn’t have a public class, i.e., it has only private classes, then there are no naming restrictions on the source file.
+
+
+###Ejemplo
+```java
+// You can make comments before the package statement if you wish
+package com.jameselsey.zoo;
+ 
+/*
+    Import statements (if there are any) must come after the package
+    and before the class declaration.
+ */
+import java.util.ArrayList;
+import java.util.List;
+ 
+public class MonkeySniffer
+{
+    public static void main(String[] args)
+    {
+        List<String> myList = new ArrayList<String>();
+        myList.add("Gibbon");
+        System.out.println("I smell a " + myList.get(0));
+ 
+        MonkeyInners monkeyInners = new MonkeyInners();
+        System.out.println(monkeyInners.inners);
+    }
+}
+ 
+class MonkeyInners
+{
+    String inners = "This is an inner!";
+}
+```
