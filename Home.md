@@ -5,8 +5,6 @@
 1.-Introductions of the members group.
 
 -Presentación de los participantes
-Como si fuera una charla informal, el asesor irá formulando las siguientes preguntas, generando una lluvia de ideas (VER: notas al asesor).  Antes de dar la respuesta, el alumno dirá su nombre a fin de irse conociendo entre los miembros del grupo.
-
 
 * *¿Por qué decidiste inscribirte en este curso?
 * *¿Qué importancia personal-laboral puede tener para ti el curso?
