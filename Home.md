@@ -8,31 +8,31 @@
 Como si fuera una charla informal, el asesor irá formulando las siguientes preguntas, generando una lluvia de ideas (VER: notas al asesor).  Antes de dar la respuesta, el alumno dirá su nombre a fin de irse conociendo entre los miembros del grupo.
 
 
-*¿Por qué decidiste inscribirte en este curso?
-*¿Qué importancia personal-laboral puede tener para ti el curso?
-*¿De qué crees serás capaz al finalizarlo?
-*¿En qué piensas aplicar los conocimientos que adquieras?
-*¿Qué representa para ti la certificación?
-*¿Tienes experiencias relacionadas con la programación?
-*¿Qué es lo que conoces acerca de la Tecnología Java?
-*¿Qué es lo que te gustaría saber?
-*¿Cómo se desarrollarán las sesiones?
-*¿Cómo se realizará la evaluación?
-*¿Cómo voy a consultar la página de Internet?
+* *¿Por qué decidiste inscribirte en este curso?
+* *¿Qué importancia personal-laboral puede tener para ti el curso?
+* *¿De qué crees serás capaz al finalizarlo?
+* *¿En qué piensas aplicar los conocimientos que adquieras?
+* *¿Qué representa para ti la certificación?
+* *¿Tienes experiencias relacionadas con la programación?
+* *¿Qué es lo que conoces acerca de la Tecnología Java?
+* *¿Qué es lo que te gustaría saber?
+* *¿Cómo se desarrollarán las sesiones?
+* *¿Cómo se realizará la evaluación?
+* *¿Cómo voy a consultar la página de Internet?
 
 2.-How Prepared Are You?
 
 To be sure you are prepared to take this course, can you answer yes to the following questions? 
 
--Can you create and edit text files using a text editor? 
--Can you use a World Wide Web (WWW) browser? 
--Can you solve logic problems?
+* -Can you create and edit text files using a text editor? 
+* -Can you use a World Wide Web (WWW) browser? 
+* -Can you solve logic problems?
 
 Para estar seguro si está preparado para tomar este curso ¿puedes contestar las siguientes preguntas?  
 
-*¿Puedes crear y corregir archivos de texto usando un editor de textos?  
-*¿Puedes utilizar un navegador del World Wide Web (WWW)? 
-*¿Puedes solucionar problemas de lógica?  
+* *¿Puedes crear y corregir archivos de texto usando un editor de textos?  
+* *¿Puedes utilizar un navegador del World Wide Web (WWW)? 
+* *¿Puedes solucionar problemas de lógica?  
 
 
 3.-Course Goals.
