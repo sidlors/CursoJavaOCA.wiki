@@ -24,6 +24,7 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 
 ### Etapas del Ciclo de Vida del producto 
 
+![](http://snag.gy/Kk4Xu.jpg)
 
 * 1	Análisis
 * 2	Diseño
