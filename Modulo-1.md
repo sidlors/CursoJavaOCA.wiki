@@ -75,8 +75,14 @@ Un primer diagrama, El diagrama de Clases
 `En el contexto de ingeniería del software, un caso de uso es una secuencia de interacciones que se desarrollarán entre un sistema y sus actores en respuesta a un evento que inicia un actor principal sobre el propio sistema. Los diagramas de casos de uso sirven para especificar la comunicación y el comportamiento de un sistema mediante su interacción con los usuarios y/u otros sistemas. O lo que es igual, un diagrama que muestra la relación entre los actores y los casos de uso en un sistema. `
 
 `Una relación es una conexión entre los elementos del modelo, por ejemplo la especialización y la generalización son relaciones.`
+_______________________________________________________________
 
-###Codificando La solución
+##Codificacion de la solución
+
+Existe [convensiones de codificacion de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
+
+
+
 
 
 Estructurar Clases
