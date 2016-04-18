@@ -1,6 +1,6 @@
 #JAVA
 ###Caracteristicas de JAVA
-
+![](http://snag.gy/0mHAi)
 
 Cuál es la definición para las siguientes palabras:
 	
