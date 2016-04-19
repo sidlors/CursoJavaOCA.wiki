@@ -1,10 +1,8 @@
-##Fundamentals of the Java™ Programming Language SL-110
+##Fundamentals of the Java™ Programming Language
 
 ###PRESENTACIÓN
 
-1.-Introductions of the members group.
-
--Presentación de los participantes
+1.-Presentación de los participantes
 
 * ¿Por qué decidiste inscribirte en este curso?
 * ¿Qué importancia personal-laboral puede tener para ti el curso?
