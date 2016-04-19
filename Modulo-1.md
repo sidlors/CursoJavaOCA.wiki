@@ -85,7 +85,10 @@ Java define una serie de palabras para la identificación de operaciones, métod
 
 ![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
+##Convensión de codificación en JAVA
+
 Existe [convensiones de codificacion de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
+
 
 ###Convenciones Clases e Interfaces.
 
@@ -130,10 +133,18 @@ al finalizar el nombre del método debe indicarse mediante paréntesis con o sin
 
 Ej:  
 ```java
-void miMetodo()
-int sumaEnteros(int a, int b)  
-Sting mensaje(String saludo) 
-boolean retornaPermisos(int tipoUsuario)
+void miMetodo(){
+ ...
+}
+int sumaEnteros(int a, int b){
+ ...
+}
+Sting mensaje(String saludo){
+ ...
+}
+boolean retornaPermisos(int tipoUsuario){
+ ...
+}
 ```
 
 ###Convenciones en Variables.
@@ -143,10 +154,10 @@ el nombre va después del tipo de dato (int, String, double, boolean) Es recomen
 
 Ej:  
 ```java
-int edad
-String nombre
-String direccionResidencia
-boolean resultadoPrueba
+int edad;
+String nombre;
+String direccionResidencia;
+boolean resultadoPrueba;
 ```
 
 ###Convenciones en Constantes.
@@ -156,11 +167,13 @@ Se separa cada palabra con un _
 se declaran similar a las variables, con la diferencia de que el tipo de dato va después de la palabra reservada final.
 
 Ej:  
+
 ```java
-final int EDAD
-final String CODIGO_CIUDAD
-final double PI
+final int EDAD;
+final String CODIGO_CIUDAD;
+final double PI;
 ```
+
 ###Archivo de Codigo Fuente de Java
 
 Estructurar Clases
