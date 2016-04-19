@@ -1,1 +1,1 @@
-![]()
+![](http://4.bp.blogspot.com/-jRJ4yReh0f4/UtEcWmiU8wI/AAAAAAAAA8U/lSoWEZYm2ts/s1600/ORacle+Certified+Java+developer.jpg)
