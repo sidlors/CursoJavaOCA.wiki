@@ -2,9 +2,11 @@
 
 Como ejemplo podemos definir una variable a que contenga 32 y esto lo escribimos como a = 32. 
 
-Posteriormente podemos cambiar el valor de a y hacer a = 78. 
+Posteriormente podemos cambiar el valor de **a**y hacer **a = 78**. 
 
-O hacer “a” equivalente al valor de otra variable “b” así: a = b.
+O hacer “a” equivalente al valor de otra variable “b” así:
+
+ **a = b**.
 
 Dado que antes hemos dicho que un objeto también ocupa un espacio de memoria: ¿en qué se parecen y en qué se diferencia un objeto de una variable? Consideraremos que las variables son entidades elementales: un número, un carácter, un valor verdadero o falso… mientras que los objetos son entidades complejas que pueden estar formadas por la agrupación de muchas variables y métodos. Pero ambas cosas ocupan lo mismo: un espacio de memoria (que puede ser más o menos grande).
 
