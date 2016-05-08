@@ -14,17 +14,15 @@ Abrimos el explorador de Windows o pulsamos sobre “Mi Pc”. Pulsamos sobre Eq
 
 En otras versiones tenemos que llegar a Configuración avanzada del sistema /  Variables de entorno... -> Nueva (Variables del sistema).
 
-![Path_windows](http://images2.hiboox.com/images/5015/diapo39639e32d44169cfb5469023eafbea82.png?26)
+
 
 Escribiremos en las cajas de texto que se muestran lo siguiente:
 
 Nombre de variable: JAVA_HOME
 
-Valor de variable: escribiremos aquí la ruta en que se haya instalado Java. Puedes consultarla en el propio explorador de Windows buscando la carpeta en que se ha instalado Java, que normalmente será del tipo C:\Program Files\Java\jdk1.8.0_72 ó C:\Program Files (x86)\Java\jdk1.8.0_72 o similar. Fíjate en la barra superior donde aparece la ruta y cópiala tal y como aparece ahí.
+Valor de variable: escribiremos aquí la ruta en que se haya instalado Java. Puedes consultarla en el propio explorador de Windows buscando la carpeta en que se ha instalado Java, que normalmente será del tipo C:\Program Files\Java\jdk1.7.0_72 ó C:\Program Files (x86)\Java\jdk1.7.0_72 o similar. Fíjate en la barra superior donde aparece la ruta y cópiala tal y como aparece ahí.
 
-
-![2](http://images0.hiboox.com/images/5015/diapo7cefb0689d96b20884ef65222ec6b935.png?9)
-![](http://images4.hiboox.com/images/4311/diapofb4182c93e5e63383a45319cfff2533f.jpg?37)
+![Path_windows](https://kaanmutlu.files.wordpress.com/2013/04/set-java-home-2.jpg)
 
 ###PASO 2: CONFIGURAR LA VARIABLE PATH
 
