@@ -93,10 +93,14 @@ Una vez descargado según sea tu sistema operativo y version (32bits o 64bits) v
 
 ![](https://snag.gy/nsBUIx.jpg)
 
-Para el control de versiones de código GIT
+###Para el control de versiones de código GIT
 
 [Git](https://git-scm.com/)
 
-Un cliente Grafico de Git que te recomiendo
+![](https://snag.gy/yFjMV3.jpg)
+
+### Cliente Grafico de Git
 
 [Git Kraken](https://www.gitkraken.com/)
+
+![](https://snag.gy/p2zCQL.jpg)
