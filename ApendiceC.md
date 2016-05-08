@@ -1,4 +1,4 @@
-#Para desarrollo Java SE Development Kid 7 (Aka JDK 7)
+#Java SE Development Kid 7 (Aka JDK 7)
 
 
 ##En windows
