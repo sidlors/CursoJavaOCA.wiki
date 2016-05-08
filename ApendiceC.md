@@ -89,8 +89,14 @@ Una vez descargado según sea tu sistema operativo y version (32bits o 64bits) v
 
 #IDE De Desarrollo
 
-[Eclipse MARS](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2)
+[NetBeans](https://netbeans.org/downloads/7.4/index.html)
 
-Para el control de versiones de código
+![](https://snag.gy/nsBUIx.jpg)
 
-[GitSVN](https://tortoisegit.org/download)
+Para el control de versiones de código GIT
+
+[Git](https://git-scm.com/)
+
+Un cliente Grafico de Git que te recomiendo
+
+[Git Kraken](https://www.gitkraken.com/)
