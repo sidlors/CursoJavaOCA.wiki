@@ -1,10 +1,12 @@
 #Para desarrollo Java SE Development Kid 7 (Aka JDK 7)
 
+
+##En windows
+
 [JDK 7](http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html)
 
 Una vez descargado según sea tu sistema operativo y version (32bits o 64bits) vamos a configurar las variables de entorno.
 
-##En windows
 
 ###PASO 1: CONFIGURAR LA VARIABLE JAVA_HOME
 
@@ -49,7 +51,10 @@ Asegúrate de que todo ha ido bien cerrando todas las ventanas y entrando a “V
 
 ##En MAC
 
-1) Descargamos el JDK 7
+1) [JDK 7](http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html)
+
+Una vez descargado según sea tu sistema operativo y version (32bits o 64bits) vamos a configurar las variables de entorno.
+
 
 
 2) Abrir una consola de comandos (Terminal) [cmd + space bar, teclear Terminal]
