@@ -1,8 +1,8 @@
 ##Fundamentals of the Java™ Programming Language
 
-###PRESENTACIÓN
+##1 Presentacion
 
-1.-Presentación de los participantes
+Presentación de los participantes
 
 * ¿Por qué decidiste inscribirte en este curso?
 * ¿Qué importancia personal-laboral puede tener para ti el curso?
@@ -16,16 +16,7 @@
 * ¿Cómo se realizará la evaluación?
 * ¿Cómo voy a consultar la página de Internet?
 
-2.-How Prepared Are You?
-
-Para estar seguro si está preparado para tomar este curso ¿puedes contestar las siguientes preguntas?  
-
-* ¿Puedes crear y corregir archivos de texto usando un editor de textos?  
-* ¿Puedes utilizar un navegador del World Wide Web (WWW)? 
-* ¿Puedes solucionar problemas de lógica?  
-
-
-3.-Objetivos Del Curso 
+###2 Objetivos Del Curso 
  
 Al terminar el curso, serás capaz de:
   
@@ -37,7 +28,32 @@ Utilizar con decisión looping constructs  y métodos para elaborar el flujo de 
 
 Implementar la tecnología Intermedia Java  y los conceptos orientados al objeto (OO) en  programas de la tecnología de Java
 
+##3 Calendario
 
-4.-Course Map.
+### Day One
+* – Lesson 1: Introduction
+* – Lesson 2: Introducing the Java Technology
+* – Lesson 3: Thinking in Objects
+* – Lesson 4: Introducing the Java Language
 
- ![](Imagen)
+### Day Two
+* – Lesson 5: Working with Primitive Variables
+* – Lesson 6: Working with Objects
+* – Lesson 7: Using Operators and Decision Constructs (lesson only)
+
+### Day Three
+* – Lesson 7: Using Operators and Decision Constructs (practices only)
+* – Lesson 8: Creating and Using Arrays
+* – Lesson 9: Using Loop Constructs
+
+### Day Four
+* – Lesson 10: Working with Methods and Method Overloading
+* – Lesson 11: Using Encapsulation and Constructors
+* – Lesson 12: Introducing Advanced Object-Oriented Concepts
+
+### Day Five
+* – Lesson 13: Handling Errors
+* – Lesson 14: The Big Picture
+
+
+
