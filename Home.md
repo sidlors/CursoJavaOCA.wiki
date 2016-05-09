@@ -20,13 +20,13 @@ Presentación de los participantes
  
 Al terminar el curso, serás capaz de:
   
-Demostrar el conocimiento de la tecnología  Java™, del lenguaje de programación Java y del Ciclo Vital del Producto.
+* Demostrar el conocimiento de la tecnología  Java™, del lenguaje de programación Java y del Ciclo Vital del Producto.
 
-Utilizar varias construcciones del lenguaje de programación Java que te facilitarán crear diversas aplicaciones en  tecnología Java.
+* Utilizar varias construcciones del lenguaje de programación Java que te facilitarán crear diversas aplicaciones en  tecnología Java.
 
-Utilizar con decisión looping constructs  y métodos para elaborar el flujo de programa.
+* Utilizar con decisión looping constructs  y métodos para elaborar el flujo de programa.
 
-Implementar la tecnología Intermedia Java  y los conceptos orientados al objeto (OO) en  programas de la tecnología de Java
+* Implementar la tecnología Intermedia Java  y los conceptos orientados al objeto (OO) en  programas de la tecnología de Java
 
 ##3 Calendario
 
