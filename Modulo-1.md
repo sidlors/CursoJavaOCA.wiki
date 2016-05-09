@@ -40,12 +40,11 @@ _______________________________________________________________
 
 _______________________________________________________________
 
-El analisis de una solución
+###El analisis de una solución
 
 ![](http://snag.gy/icOGm.jpg)
 
 El Dominio del Problema
-
 
 ![](http://snag.gy/nk7St.jpg)
 
