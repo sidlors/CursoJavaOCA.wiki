@@ -12,15 +12,57 @@ Para poner las cosas en perspectiva, Java es el lenguaje de desarrollo más util
 * 71.2 million people connect to the web on Java-powered devices (InStat 2010).
 * 1.4 billion Java Cards are manufactured every year (InStat 2010).
 
-##Caracteristicas de JAVA
 
-Cuál es la definición para las siguientes palabras:
-	
-1. Orientado al objeto 
-2. Distribuido 
-3. Simple
-4. Multihilvanado. 
-6. Plataforma-independiente
+
+#Caracteristicas de JAVA
+## 1 Orientado al objeto 
+###Procedural Programming VS OOP 
+El lenguaje de programación Java es un lenguaje de programación orientado a objetos (POO), uno de los principales objetivos del programador Java es la creación de objetos, piezas de código autónoma, que puede interactuar con otros objetos para resolver un problema. POO se inició con la Simula-67 lenguaje de programación en 1967, y ha dado lugar a lenguajes de programación tales como C ++, en la que el lenguaje de programación Java se basa libremente.
+
+El diagrama demuestra el enfoque de un programa de procedimiento en la secuencia.
+
+### Otros Lenguajes Orientados a Objetos
+
+![](http://www.doc.ic.ac.uk/project/examples/2012/163/g1216315/web/img/oop/compare.jpg)
+
+POO difiere de la programación de procedimiento debido a la programación de procedimiento hace hincapié en la secuencia de pasos necesarios para resolver un problema de codificación, mientras que OOP hace hincapié en la creación y la interacción de los objetos.
+
+* **Modularidad:** El código fuente de un objeto puede ser escrito y mantenido de forma independiente de el código fuente de otros objetos. Una vez creado, un objeto puede transmitirse fácilmente alrededor dentro del sistema.
+* **Información Oculta:** Al interactuar solamente con métodos de un objeto, los detalles de su interior aplicación permanecen ocultos del mundo exterior.
+* **Código reutilizable:** Si ya existe un objeto (tal vez escrito por otro desarrollador de software), puede utilizar ese objeto en el programa. Esto permite a los especialistas para implementar / prueba / depuración, objetos específicos de tareas complejas, que luego se puede confiar para ejecutar en su propio código.
+* **Flexibilidad y facilidad en depuración:** Si se encuentra un objeto en particular que sea problemático, puede
+bastará con retirarla de su aplicación y conecte un objeto diferente como su reemplazo. Esta es análoga a la solución de problemas mecánicos en el mundo real. Si se rompe un perno, que sustituya el pero no, no toda la máquina.
+
+El diagrama ilustra el enfoque de un programa orientado a objetos en los objetos y las interacciones de objetos.
+
+![Imagen de Objetos]()
+
+##2. Distribuido 
+
+El lenguaje de programación Java es un lenguaje distribuido debido a que el lenguaje proporciona soporte para las tecnologías de red distribuidos, como invocación de método remoto (RMI), CORBA (CORBA), y Universal Resource Locator (URL).
+
+Además, las capacidades de carga dinámica de clases de Java que fragmentos de código para ser descargados a través de Internet y se ejecutan en un ordenador personal.
+
+:memo: 
+Nota: Los términos de **tecnología Java y lenguaje de programación Java** no se refieren a la misma cosa.
+
+La tecnología Java se refiere a una familia de productos de tecnología Java de los cuales el lenguaje de programación es sólo una parte.
+
+##3. Simple
+
+* Se utilizan referencias  en lugar de punteros de memoria.
+* Un tipo de datos booleano puede tener un valor de true o falso.
+* Gestión de la memoria es automática.
+
+El lenguaje de programación Java es simple porque los diseñadores eliminan algunos de los complejos o construcciones de programación oscuros encuentran en otros lenguajes de programación. como ejemplo, el lenguaje de programación Java no permite a los programadores para manipular directamente punteros a ubicaciones de memoria (una característica compleja de lenguajes de programación C y C++).
+
+En su lugar, el lenguaje de programación Java sólo se permite a los programadores para manipular objetos usando las referencias a objetos. El lenguaje de programación también se usa una función llamada a un recolector de basura para
+supervisar y quitar objetos que ya no se hace referencia. Otra característica que hace que el Java lenguaje de programación simple es que un booleano de Java sólo puede tener un valor verdadero o falso, a diferencia algunos otros idiomas, donde booleano está representada por 0 y 1.
+
+##4. Multihilvanado. 
+
+
+##5. Plataforma-independiente
 
 
 Utilizar la Plataforma de Java, componentes de la edición estándar SDK
