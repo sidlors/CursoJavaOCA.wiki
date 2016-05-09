@@ -1,15 +1,25 @@
 
 ###Objectives
-
-* Comparar Java con otros Lenguajes
+* Identifying Java Technology Product Groups
 * Conocer los diferentes IDE's que soportan Java
 * Describir cada fase del ciclo de vida de un producto
 
 ##Introduccion a la Tecnologia Java
 
-Para poner las cosas en perspectiva, Java es el lenguaje de desarrollo más utilizado en el, con más de 9 millones de desarrolladores diciendo que pasan al menos parte de su tiempo el desarrollo en Java, de acuerdo con un reciente estudio de Evans Data. Eso está fuera de una población mundial de cerca de 14 millones de desarrolladores.
+Oracle ofrece una línea completa de productos de tecnología Java que van desde kits que crean programas de tecnología Java para entornos de emulación (pruebas) para los dispositivos de consumo, como teléfonos celulares. Como se indica en el gráfico, todos los productos de la tecnología Java comparten el fundamento del lenguaje Java. tecnologías Java, como la máquina virtual de Java, se incluyen (en diferentes formas) en tres diferentes grupos de productos, cada uno diseñado para satisfacer las necesidades de un mercado objetivo en particular.
 
-![](http://www.developpez.com/public/images/news/IEEERankingSpectrum.png)
+La figura ilustra los tres grupos de productos de Java la tecnología y sus tipos de dispositivos de destino. Cada edición incluye un kit de desarrollo de Java (JDK) [también conocido como un kit de desarrollo de software (SDK)] que permite a los programadores crear, compilar y ejecutar programas de tecnología Java en una plataforma en particular.
+
+Nota: La API de JavaFX es un cliente rico para la creación de interfaces de usuario para el programa Java. El MSA API es la aplicación de software móvil utilizado para crear interfaces de usuario en dispositivos portátiles.
+
+##Java SE
+
+Is used to develop applets that run within web browsers and  applications that run on desktop computers
+
+
+##IDE's de Desarrollo Java
+
+
 
 ###Etapas del Ciclo de Vida del producto 
 
