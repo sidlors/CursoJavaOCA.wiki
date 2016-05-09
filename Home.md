@@ -56,4 +56,9 @@ Al terminar el curso, serás capaz de:
 * – Lesson 14: The Big Picture
 
 
+###Metodologia
 
+1. Teoria
+1. Participacion
+1. Laboratorios
+1. Simuladores
