@@ -17,6 +17,17 @@ Nota: La API de JavaFX es un cliente rico para la creación de interfaces de usu
 Is used to develop applets that run within web browsers and  applications that run on desktop computers
 
 
+Java Platform, Standard Edition (Java SE): Se utiliza para desarrollar applets y aplicaciones que se ejecutan
+dentro de los navegadores web y en las computadoras de escritorio. Por ejemplo, se puede utilizar el Java SE JDK
+crear un programa de procesamiento de textos para una computadora personal.
+
+Estamos utilizando dos aplicaciones de escritorio Java en este curso: NetBeans y UMLet.
+
+Nota: Applets y aplicaciones difieren de varias maneras. En primer lugar, los applets son lanzados dentro de una web
+navegador, mientras que las aplicaciones se inician dentro de un sistema operativo. Si bien este curso se centra
+principalmente en el desarrollo de aplicaciones, la mayor parte de la información de este curso se puede aplicar a applet de desarrollo.
+
+
 ##IDE's de Desarrollo Java
 
 
