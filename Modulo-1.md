@@ -18,24 +18,27 @@ Cuál es la definición para las siguientes palabras:
 
 Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 
-* 	Entorno de ejecución Java (JRE):  
-* 	Máquina virtual de Java (JVM™) para la plataforma que  usted elija 
-* 	Bibliotecas de  clase Java para la plataforma que usted elija 
-* 	Compilador de Tecnología  Java 
-* 	Documentación de la biblioteca de clases Java (API) (como descarga separada) 
-* 	Utilidades adicionales, tales como utilidades para crear los ficheros de archivo Java (JAR files) y para reparar programas de Tecnología Java 
-* 	Ejemplos de programas de Tecnología Java 
+* Entorno de ejecución Java (JRE):  
+* Máquina virtual de Java (JVM™) para la plataforma que  usted elija 
+* Bibliotecas de  clase Java para la plataforma que usted elija 
+* Compilador de Tecnología  Java 
+* Documentación de la biblioteca de clases Java (API) (como descarga separada) 
+* Utilidades adicionales, tales como utilidades para crear los ficheros de archivo Java (JAR files) y para reparar programas de Tecnología Java 
+* Ejemplos de programas de Tecnología Java 
 
+_______________________________________________________________
 
 ###Etapas del Ciclo de Vida del producto 
 
 ![](http://snag.gy/Kk4Xu.jpg)
 
+_______________________________________________________________
 
 ###El trabajo de Realizar una solucion de Software
 
 ![](http://snag.gy/yslIy.jpg)
 
+_______________________________________________________________
 
 El analisis de una solución
 
@@ -123,6 +126,7 @@ package vo;
 package dao; 
 package imagenes.iconos;
 ```
+_______________________________________________________________
 
 ###Convenciones en Métodos.
 
@@ -231,6 +235,7 @@ class MonkeyInners
 }
 ```
 
+_______________________________________________________________
 
 ##Entorno de Desarrollo Integrado (IDE).
 
