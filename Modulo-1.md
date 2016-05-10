@@ -14,7 +14,7 @@ Para poner las cosas en perspectiva, Java es el lenguaje de desarrollo más util
 
 
 
-#Caracteristicas de JAVA
+#Características de Java
 ## 1 Orientado al objeto 
 ###Procedural Programming VS OOP 
 El lenguaje de programación Java es un lenguaje de programación orientado a objetos (POO), uno de los principales objetivos del programador Java es la creación de objetos, piezas de código autónoma, que puede interactuar con otros objetos para resolver un problema. POO se inició con la Simula-67 lenguaje de programación en 1967, y ha dado lugar a lenguajes de programación tales como C ++, en la que el lenguaje de programación Java se basa libremente.
