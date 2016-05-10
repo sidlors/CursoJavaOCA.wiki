@@ -1,6 +1,6 @@
 ##Fundamentals of the Java™ Programming Language
 
-##1 Presentacion
+##1.- Presentacion
 
 Presentación de los participantes
 
@@ -16,7 +16,7 @@ Presentación de los participantes
 * ¿Cómo se realizará la evaluación?
 * ¿Cómo voy a consultar la página de Internet?
 
-###2 Objetivos Del Curso 
+###2.- Objetivos Del Curso 
  
 Al terminar el curso, serás capaz de:
   
@@ -28,7 +28,7 @@ Al terminar el curso, serás capaz de:
 
 * Implementar la tecnología Intermedia Java  y los conceptos orientados al objeto (OO) en  programas de la tecnología de Java
 
-##3 Calendario
+##3.- Calendario
 
 ### Day One
 * – Lesson 1: Introduction
@@ -56,7 +56,7 @@ Al terminar el curso, serás capaz de:
 * – Lesson 14: The Big Picture
 
 
-##4 Metodologia de Este Curso
+##4.- Metodologia de Este Curso
 
 1. Teoria
 1. Participacion
