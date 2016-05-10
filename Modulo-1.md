@@ -1,7 +1,7 @@
 
 #Características de Java
-## 1 Orientado al objeto 
-###Procedural Programming VS OOP 
+## 1 Orientado a objetos 
+###Programación Procedural VS POO 
 El lenguaje de programación Java es un lenguaje de programación orientado a objetos (POO), uno de los principales objetivos del programador Java es la creación de objetos, piezas de código autónoma, que puede interactuar con otros objetos para resolver un problema. POO se inició con la Simula-67 lenguaje de programación en 1967, y ha dado lugar a lenguajes de programación tales como C ++, en la que el lenguaje de programación Java se basa libremente.
 
 ![](https://snag.gy/T0XqQE.jpg)
@@ -10,17 +10,12 @@ El diagrama demuestra el enfoque de un programa de procedimiento en la secuencia
 
 ![](https://snag.gy/gplBLT.jpg)
 
-### Otros Lenguajes Orientados a Objetos
-
-![](http://www.doc.ic.ac.uk/project/examples/2012/163/g1216315/web/img/oop/compare.jpg)
-
 POO difiere de la programación de procedimiento debido a la programación de procedimiento hace hincapié en la secuencia de pasos necesarios para resolver un problema de codificación, mientras que OOP hace hincapié en la creación y la interacción de los objetos.
 
-* **Modularidad:** El código fuente de un objeto puede ser escrito y mantenido de forma independiente de el código fuente de otros objetos. Una vez creado, un objeto puede transmitirse fácilmente alrededor dentro del sistema.
+* **Modularidad:** El código fuente de un objeto puede ser escrito y mantenido de forma independiente del código fuente de otros objetos. Una vez creado, un objeto puede replicarse fácilmente dentro del sistema.
 * **Información Oculta:** Al interactuar solamente con métodos de un objeto, los detalles de su interior aplicación permanecen ocultos del mundo exterior.
 * **Código reutilizable:** Si ya existe un objeto (tal vez escrito por otro desarrollador de software), puede utilizar ese objeto en el programa. Esto permite a los especialistas para implementar / prueba / depuración, objetos específicos de tareas complejas, que luego se puede confiar para ejecutar en su propio código.
-* **Flexibilidad y facilidad en depuración:** Si se encuentra un objeto en particular que sea problemático, puede
-bastará con retirarla de su aplicación y conecte un objeto diferente como su reemplazo. Esta es análoga a la solución de problemas mecánicos en el mundo real. Si se rompe un perno, que sustituya el pero no, no toda la máquina.
+* **Flexibilidad y facilidad en depuración:** Si se encuentra un objeto en particular que sea problemático, bastará con retirarla de su aplicación y conecte un objeto diferente como su reemplazo. Esta es análoga a la solución de problemas mecánicos en el mundo real. Si se rompe un perno, que sustituya el pero no toda la máquina.
 
 El diagrama ilustra el enfoque de un programa orientado a objetos en los objetos y las interacciones de objetos.
 
@@ -82,7 +77,12 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 * Compilador de Tecnología  Java 
 * Documentación de la biblioteca de clases Java (API) (como descarga separada) 
 * Utilidades adicionales, tales como utilidades para crear los ficheros de archivo Java (JAR files) y para reparar programas de Tecnología Java 
-* Ejemplos de programas de Tecnología Java 
+* Ejemplos de programas de Tecnología Java
+
+
+### Otros Lenguajes Orientados a Objetos
+
+![](http://www.doc.ic.ac.uk/project/examples/2012/163/g1216315/web/img/oop/compare.jpg)
 
 ##El path Oracle Java
 
