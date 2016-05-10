@@ -56,7 +56,7 @@ Al terminar el curso, serás capaz de:
 * – Lesson 14: The Big Picture
 
 
-##4 Metodologia
+##4 Metodologia de Este Curso
 
 1. Teoria
 1. Participacion
