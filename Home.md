@@ -62,3 +62,8 @@ Al terminar el curso, serás capaz de:
 1. Participacion
 1. Laboratorios
 1. Simuladores
+
+
+👍 
+
+http://prezi.com/o7vcpzvnd9th/?utm_campaign=share&utm_medium=copy
