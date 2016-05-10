@@ -84,6 +84,20 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 
 ![](http://www.doc.ic.ac.uk/project/examples/2012/163/g1216315/web/img/oop/compare.jpg)
 
+##Entorno de Desarrollo Integrado (IDE).
+
+Un entorno de desarrollo integrado, es un entorno de programación que ha sido empaquetado como un programa de aplicación, es decir, consiste al menos de un editor de código, un compilador, un depurador y un constructor de interfaz gráfica (GUI).
+
+Los IDE proveen un marco de trabajo amigable para la mayoría de los lenguajes de programación tales como C++, PHP, Python, Java, C#, Delphi, Visual Basic, etc. En algunos lenguajes, un IDE puede funcionar como un sistema en tiempo de ejecución, en donde se permite utilizar el lenguaje de programación en forma interactiva, sin necesidad de trabajo orientado a archivos de texto.
+
+Algunos ejemplos de entornos integrados de desarrollo (IDE) son los siguientes:
+
+* Eclipse
+* NetBeans
+* IntelliJ IDEA
+* JBuilder de Borland
+* JDeveloper de Oracle
+
 ##El path Oracle Java
 
 ![](http://snag.gy/0mHAi)
