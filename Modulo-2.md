@@ -4,6 +4,22 @@
 * Conocer los diferentes IDE's que soportan Java
 * Describir cada fase del ciclo de vida de un producto
 
+#JAVA Techonology Platform
+
+Para poner las cosas en perspectiva, Java es el lenguaje de desarrollo más utilizado en el mundo, con más de 9 millones de desarrolladores de acuerdo a un estudio de Evans Data en una población mundial de cerca de 14 millones de desarrolladores.
+
+* 1.1 millones desktops de ejecución de Java (Nielsen Online, Gartner 2010).
+* 930 millones de JRE descarga un año (agosto 2009-2010): El JRE (Java Runtime) es utilizado por los usuarios finales.
+* 9.5 millones de JDK descarga un año (agosto 2009-2010): El JDK (Java Development Kit) es utilizado por los desarrolladores de Java
+* 3 billion mobile phones run on Java.
+* 31 times more Java phones ship every year than Android and Apple combined (Gartner 2009).
+* 5 of the top 5 manufacturers ship Java
+* 100% of Blu-ray players run Java.
+* 71.2 million people connect to the web on Java-powered devices (InStat 2010).
+* 1.4 billion Java Cards are manufactured every year (InStat 2010).
+
+![](https://www.javacodegeeks.com/wp-content/uploads/2014/03/jcg-java-history-facts.jpg)
+
 ##Introduccion a la Tecnologia Java
 
 Oracle ofrece una línea completa de productos de tecnología Java que van desde kits que crean programas de tecnología Java para entornos de emulación (pruebas) para los dispositivos de consumo, como teléfonos celulares. Como se indica en el gráfico, todos los productos de la tecnología Java comparten el fundamento del lenguaje Java. tecnologías Java, como la máquina virtual de Java, se incluyen (en diferentes formas) en tres diferentes grupos de productos, cada uno diseñado para satisfacer las necesidades de un mercado objetivo en particular.
@@ -32,6 +48,9 @@ principalmente en el desarrollo de aplicaciones, la mayor parte de la informaci�
 
 ##IDE's de Desarrollo Java
 
+Nuestro IDE En este curso sera Netbeans
+
+![](https://snag.gy/xm4uST.jpg)
 
 
 ###Etapas del Ciclo de Vida del producto 
