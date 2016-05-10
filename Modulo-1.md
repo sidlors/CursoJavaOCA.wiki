@@ -8,7 +8,7 @@ El lenguaje de programación Java es un lenguaje de programación orientado a ob
 
 El diagrama demuestra el enfoque de un programa de procedimiento en la secuencia.
 
-![](https://snag.gy/gplBLT.jpg)
+
 
 POO difiere de la programación de procedimiento debido a la programación de procedimiento hace hincapié en la secuencia de pasos necesarios para resolver un problema de codificación, mientras que OOP hace hincapié en la creación y la interacción de los objetos.
 
@@ -19,7 +19,7 @@ POO difiere de la programación de procedimiento debido a la programación de pr
 
 El diagrama ilustra el enfoque de un programa orientado a objetos en los objetos y las interacciones de objetos.
 
-![Imagen de Objetos]()
+![](https://snag.gy/gplBLT.jpg)
 
 ##2. Distribuido 
 
