@@ -1,3 +1,5 @@
+#[Presentacion/Practica](http://prezi.com/8l6bep4dcd4u/?utm_campaign=share&utm_medium=copy&rc=ex0share)
+
 ## ¿Qué es un sistema de control de versiones?
 
 
@@ -45,4 +47,3 @@ Otras funciones soportadas son:
 
 ![](https://snag.gy/6NGZcb.jpg)
 
-http://prezi.com/8l6bep4dcd4u/?utm_campaign=share&utm_medium=copy&rc=ex0share
