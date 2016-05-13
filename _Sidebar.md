@@ -6,6 +6,7 @@
   + [Lesson 2](Modulo-2)
   + [Lesson 3](Module3)
   + [Lesson 4](Module-4)
+  * [git](Git)
 * Día 2
   + [Lesson 5](Modulo-5)
   + [Lesson 6](Modulo-6)
