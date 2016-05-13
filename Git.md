@@ -39,3 +39,6 @@ Estas operaciones dependen un poco del tipo de SCV que estemos utilizando.
 ###Crea tu cuenta y unete al equipo
 
 ![](https://snag.gy/j0klNz.jpg)
+
+
+http://prezi.com/8l6bep4dcd4u/?utm_campaign=share&utm_medium=copy&rc=ex0share
