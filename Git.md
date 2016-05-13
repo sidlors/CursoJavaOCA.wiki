@@ -1,44 +1,56 @@
-#Versionador de código?
+## ¿Qué es un sistema de control de versiones?
 
-Un Sistema de Versionado de Código (SVC) en abstracto es lo que nos permite compartir el código fuente de nuestros desarrollos y a la vez mantener un registro de los cambios por los que va pasando.
+
+* En general va a ser la herramienta más importante y fundamental dentro del desarrollo. también vamos a tener otras herramientas para publicar releases, documentación, para integración y control de calidad, pero todo va a depender de la herramienta SVC.
+
+* Un sistema de control de versiones (VCS) permite realizar un seguimiento de la historia de una colección de archivos.
+
+* Cada versión captura una instantánea de los archivos en un punto determinado en el tiempo y el VCS permite alternar entre estas versiones. Estas versiones se almacenan en un lugar específico, por lo general llama repositorio.
+
+* El proceso de crear diferentes versiones (instantáneas) en el repositorio se representa en el siguiente gráfico. 
+
+![](http://www.vogella.com/tutorials/Git/img/xvcs_state10.png.pagespeed.ic.AcfjZsg3w-.png)
+
+Proveedores de servicio VCS
+
 
 ![](http://community.embarcadero.com/uploads/7053/Skill-Sprint-VCS.png)
 
-En general va a ser la herramienta más importante y fundamental dentro del desarrollo. Después veremos que también vamos a tener otras herramientas para publicar releases, documentación, para integración y control de calidad, pero todo va a depender de la herramienta SVC.
+##Que tanto se usa git
 
-Si se pierden los releases, más allá de ser un inconveniente, se puede salvar en base al SVC.
+![](http://duckrowing.com/wp-content/uploads/2014/04/chart.png?b8473f)
 
-En cambio si se corrompe, borra o "pierde" el SVC estamos perdidos!!. 😒 
 
-En general:
+###El flujo de trabajo en git
 
-se basan en versionar archivos y carpetas éstos conforman un repositorio
-los desarrolladores utilizan un programa cliente que... permite una serie de operaciones básicas: 
+![](http://www.tekritisoftware.com/sites/default/files/git_cvs_version_control_system.png)
+
 
 1. Obtener una copia local de repositorio
 1. Publicar cambios a un repositorio
 
-otras funciones accesorias:
+Otras funciones soportadas son:
 
-* revisar los cambios
-* obtener una copia de una revisión en particular
-* deshacer cambios.
-* marcar (taggear) una revisión
-* ver quién, por qué y cuándo modifico cierto archivo/carpeta
+* Revicion de cambios
+* Obtener una copia de una revisión en particular
+* Deshacer cambios.
+* Marcar (taggear) una revisión (TAG , BRANCH, TRUNK/PRINCIPAL/Master)
+* Ver quién, por qué y cuándo modifico cierto archivo/carpeta (Logs de commits)
 
 Estas operaciones dependen un poco del tipo de SCV que estemos utilizando.
 
-![](http://duckrowing.com/wp-content/uploads/2014/04/chart.png?b8473f)
+
 
 ##Git Nuestra Herramienta de Subversion de Codigo
 
 ![](https://snag.gy/l7zVa0.jpg)
 
-![](https://snag.gy/6NGZcb.jpg)
+
 
 ###Crea tu cuenta y unete al equipo
 
 ![](https://snag.gy/j0klNz.jpg)
 
+![](https://snag.gy/6NGZcb.jpg)
 
 http://prezi.com/8l6bep4dcd4u/?utm_campaign=share&utm_medium=copy&rc=ex0share
