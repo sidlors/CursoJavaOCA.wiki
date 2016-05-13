@@ -16,14 +16,8 @@ Proveedores de servicio VCS
 
 ![](http://community.embarcadero.com/uploads/7053/Skill-Sprint-VCS.png)
 
-##Que tanto se usa git
-
-![](http://duckrowing.com/wp-content/uploads/2014/04/chart.png?b8473f)
-
 
 ###El flujo de trabajo en git
-
-![](http://www.tekritisoftware.com/sites/default/files/git_cvs_version_control_system.png)
 
 
 1. Obtener una copia local de repositorio
@@ -37,14 +31,12 @@ Otras funciones soportadas son:
 * Marcar (taggear) una revisión (TAG , BRANCH, TRUNK/PRINCIPAL/Master)
 * Ver quién, por qué y cuándo modifico cierto archivo/carpeta (Logs de commits)
 
-Estas operaciones dependen un poco del tipo de SCV que estemos utilizando.
-
+![](http://www.tekritisoftware.com/sites/default/files/git_cvs_version_control_system.png)
 
 
 ##Git Nuestra Herramienta de Subversion de Codigo
 
 ![](https://snag.gy/l7zVa0.jpg)
-
 
 
 ###Crea tu cuenta y unete al equipo
