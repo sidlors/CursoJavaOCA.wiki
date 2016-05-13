@@ -16,6 +16,10 @@ Presentación de los participantes
 * ¿Cómo se realizará la evaluación?
 * ¿Cómo voy a consultar la página de Internet?
 
+###Apuntate!!
+
+[Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933/edit)
+
 ###2.- Objetivos Del Curso 
  
 Al terminar el curso, serás capaz de:
