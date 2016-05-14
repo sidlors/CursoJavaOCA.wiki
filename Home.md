@@ -20,6 +20,8 @@ Presentación de los participantes
 
 [Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933/edit)
 
+![](http://empleosti.la/blog/wp-content/uploads/2015/09/3razonesparaCertificarteTI.png)
+
 ###2.- Objetivos Del Curso 
  
 Al terminar el curso, serás capaz de:
