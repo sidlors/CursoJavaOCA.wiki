@@ -1,46 +1,13 @@
 
-#Codificacion de la solución en Java
-
-
-
-###Tipos de Datos En Java
-
-Como ejemplo podemos definir una variable a que contenga 32 y esto lo escribimos como a = 32. 
-
-Posteriormente podemos cambiar el valor de **a**y hacer **a = 78**. 
-
-O hacer “a” equivalente al valor de otra variable “b” así:
-
- **a = b**.
-
-Dado que antes hemos dicho que un objeto también ocupa un espacio de memoria: ¿en qué se parecen y en qué se diferencia un objeto de una variable? Consideraremos que las variables son entidades elementales: un número, un carácter, un valor verdadero o falso… mientras que los objetos son entidades complejas que pueden estar formadas por la agrupación de muchas variables y métodos. Pero ambas cosas ocupan lo mismo: un espacio de memoria (que puede ser más o menos grande).
-
-En los programas en Java puede ser necesario tanto el uso de datos elementales como de datos complejos. Por eso en Java se usa el término “Tipos de datos” para englobar a cualquier cosa que ocupa un espacio de memoria y que puede ir tomando distintos valores o características durante la ejecución del programa. 
-
-Es decir, en vez de hablar de tipos de variables o de tipos de objetos, hablaremos simplemente de tipos de datos. Sin embargo, a veces “coloquialmente” no se utiliza la terminología de forma estricta: puedes encontrarte textos o páginas web donde se habla de una variable en alusión a un objeto.
-
-En Java diferenciamos dos tipos de datos: por un lado, los tipos primitivos, que se corresponden con los tipos de variables en lenguajes como C y que son los datos elementales que hemos citado. Por otro lado, los tipos objeto (que normalmente incluyen métodos).
-
-Veamos los tipos de datos en Java sobre un esquema de síntesis:
-
-
-![](http://images4.hiboox.com/images/4511/2faeb89d82ab95913cc7fa504247e095.jpg)
-
-
-###Metodos y Encapsulacion
-###Control de Flujo
-
-
-
 ###Palabras reservadas 
 
 Java define una serie de palabras para la identificación de operaciones, métodos, clases etc con el fin de que el compilador pueda entender los procesos que se están desarrollando... estas palabras no pueden ser usadas por el desarrollador para nombres de métodos, variables, clases entre otras, pues como se mencionó cada una tiene un objetivo dentro del lenguaje ([Su uso aqui](ApendiceB))
 
 ![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
-##Convensión de codificación en JAVA
+##Convención de codificación en JAVA
 
-Existe [convensiones de codificacion de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
+Existe [convenciones de codificación de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
 
 
 ###Convenciones Clases e Interfaces.
@@ -141,7 +108,7 @@ Estructurar Clases
 ![](http://snag.gy/oj4at.jpg)
 
 
-##Reglas de codificacion de un archivo fuente .java que se deben aprender :eyes: 
+##Reglas de codificación de un archivo fuente .java que se deben aprender :eyes: 
 
 
 * Si la clase esta en un paquete particular, la sentencia *package* debe ser la primera línea de "código" (ya que puede tener comentarios antes) en el archivo fuente. 
