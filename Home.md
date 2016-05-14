@@ -18,7 +18,7 @@ Presentación de los participantes
 
 ###Apuntate!! 📔 
 
-[Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933/edit)
+[Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933)
 
 ![](http://empleosti.la/blog/wp-content/uploads/2015/09/3razonesparaCertificarteTI.png)
 
