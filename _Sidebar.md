@@ -2,15 +2,15 @@
 
 * Día 1
   + [Presentacion del curso](https://github.com/sidlors/CursoJavaOCA/wiki)
-  + [Lesson 1](Modulo-1)
-  + [Lesson 2](Modulo-2)
-  + [Lesson 3](Module3)
-  + [Lesson 4](Module-4)
-  * [git](Git)
+  + [Lesson 1](Modulo-1) 📝 
+  + [Lesson 2](Modulo-2) 📝 
+  + [Lesson 3](Module3)  📝 
+  + [Lesson 4](Module-4) 📝 
+  * [git](Git) 💡 
 * Día 2
-  + [Practice 1](Practice-1)
-  + [Lesson 5](Modulo-5)
-  + [Lesson 6](Modulo-6)
+  + [Practice 1](Practice-1) 💻 
+  + [Lesson 5](Modulo-5) 📝 
+  + [Lesson 6](Modulo-6) 📝 
 * Día 3
   + [Lesson 7](Module-7)
   + [Lesson 8](Module-8)
