@@ -16,6 +16,9 @@ Lo conectamos con github
 
 ![](https://snag.gy/Yxt6rq.jpg)
 
+
+
+
 ![](https://snag.gy/hWaBPY.jpg)
 
 Vamos a Clonar el repositorio del equipo que tenemos en github 
@@ -38,3 +41,5 @@ Finalmente tenemos ya el repositorio en nuestro equipo local
 1.- Vamos  a abrir si no lo hemos hecho nuestro Netbeans e importar a nuestro workspace el proyecto
 
 ![](https://snag.gy/2HmR0Y.jpg)
+
+![](https://snag.gy/PhiRQ3.jpg)
