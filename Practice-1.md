@@ -43,3 +43,9 @@ Finalmente tenemos ya el repositorio en nuestro equipo local
 ![](https://snag.gy/2HmR0Y.jpg)
 
 ![](https://snag.gy/PhiRQ3.jpg)
+
+
+Vamos a instalar la barra git en netbeans
+
+![](https://snag.gy/UDlpb0.jpg)
+
