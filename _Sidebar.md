@@ -8,6 +8,7 @@
   + [Lesson 4](Module-4)
   * [git](Git)
 * Día 2
+  + [Practice 1](Practice-1)
   + [Lesson 5](Modulo-5)
   + [Lesson 6](Modulo-6)
 * Día 3
