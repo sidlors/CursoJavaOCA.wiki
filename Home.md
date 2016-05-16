@@ -16,9 +16,12 @@ Presentación de los participantes
 * ¿Cómo se realizará la evaluación?
 * ¿Cómo voy a consultar la página de Internet?
 
-###Apuntate!! 📔 
+###Apuntate!! :notebook: 
 
 [Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933)
+
+
+###La importancia de una certificacion
 
 ![](http://empleosti.la/blog/wp-content/uploads/2015/09/3razonesparaCertificarteTI.png)
 
@@ -42,7 +45,10 @@ Al terminar el curso, serás capaz de:
 * – Lesson 3: Thinking in Objects
 * – Lesson 4: Introducing the Java Language
 
+* Presentacion de github
+
 ### Day Two
+* - Practica1
 * – Lesson 5: Working with Primitive Variables
 * – Lesson 6: Working with Objects
 * – Lesson 7: Using Operators and Decision Constructs (lesson only)
