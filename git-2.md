@@ -2,7 +2,7 @@ Estos tres comandos tienen propósitos completamente diferentes. No son ni remot
 
 ##git revert
 
-Este comando crea un nuevo commit que deshace los cambios de una confirmación anterior. Este comando agrega nueva historia para el proyecto (que no se modifique el historial existente).
+Este comando crea un nuevo commit que deshace los cambios de una commit anterior. Este comando agrega al historial proyecto (no modifica el historial existente).
 
 ###git checkout
 
