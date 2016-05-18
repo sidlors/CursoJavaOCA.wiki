@@ -11,6 +11,7 @@
   + [Practice 1](Practice-1) :computer:  
   + [Lesson 5](Modulo-5) :memo:
   + [Lesson 6](Modulo-6) :memo:
+  + [git comando basicos](git-2)
 * Día 3
   + [Lesson 7](Module-7)
   + [Lesson 8](Module-8)
