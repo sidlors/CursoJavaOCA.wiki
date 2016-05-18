@@ -8,9 +8,9 @@ Este comando crea un nuevo commit que deshace los cambios de una commit anterior
 
 This command checks-out content from the repository and puts it in your work tree. It can also have other effects, depending on how the command was invoked. For instance, it can also change which branch you are currently working on. This command doesn't make any changes to the history.
 
-Este comando comprueba el contenido del depósito y lo pone en su árbol de trabajo. 
+Este comando comprueba el contenido del depósito y lo pone en su árbol de trabajo. si no habias confirmado con commit tus ultimos cambios este comando los "plancharia".
 
-También puede tener otros efectos, dependiendo de cómo se invoca el comando. Por ejemplo, también puede cambiar la rama que está trabajando en ese momento. Este comando no realiza ningún cambio en la historia.
+También puede tener otros efectos, dependiendo de cómo se invoca el comando. Por ejemplo, también puede cambiar la rama que está trabajando en ese momento. Este comando no realiza ningún cambio en el historial.
 
 ###git reset
 
