@@ -1,3 +1,26 @@
+##Introducción al Lenguaje Java
+
+* Definición de Clase
+* Definición de Objeto
+* Atributos
+* Metodos
+* Variable
+
+###Estructura de una clase
+
+![](https://snag.gy/YIFW3q.jpg)
+
+###Significado de caracteres especiales
+
+![](https://snag.gy/MB5YST.jpg)
+
+* • Braces {} signify a block of code. The curly braces enclose the code for a specific method or the code for an entire class. (These are just some of the uses for curly braces.)
+* • Parentheses ( ) are used to indicate input data (also called “arguments”) that can be passed into a method.
+* • Semicolons (;) signify the end of a statement.
+* • Commas (,) can separate multiple arguments and values.
+* • Single quotation marks (' ') define single characters.
+* • Double quotation marks (" ") define a string of multiple characters.
+* • Double forward slashes (//) indicate a single-line comment.
 
 ###Palabras reservadas 
 
@@ -153,6 +176,5 @@ class MonkeyInners
 ```
 
 _______________________________________________________________
-
 
 
