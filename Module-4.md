@@ -8,19 +8,37 @@
 
 ###Estructura de una clase
 
+Toda progama en JAVA ***( :eyes:  JAVA en mayuscula)*** esta construido por archivos fuente .java en los que se declaran las clases de nuestro aplicativo( ya se a una aplicacion Java SE, Java EE, Java SE JavaFX... etcll) 
+
+La estructura de un archivo .java es la siguiente
+
+* La declaracion de la clase
+* Declaracion de los atributos(Opcional)
+  + Los atributos pueden ser  inicializados en tiempo de declaracion tambien* Methods (optional)
+* Comentarios (optional)
+
+Variables mantienen valores, valores pueden cambiar durante el curso de la aplicación. 
+
+Los atributos son un tipo de variable, **Las variables locales son otro tipo de variable** 
+
+La distincion entre ellas es el alcance (**scope**) de cada una, es decir el ambito donde tiene vida y es posible hacer referencia a ellos. (aqui viene el principio de encapsulacion).
+
+
 ![](https://snag.gy/YIFW3q.jpg)
+
+:eyes: Como puedes notar Las variables también se pueden inicializar en el momento de la declaración.
 
 ###Significado de caracteres especiales
 
 ![](https://snag.gy/MB5YST.jpg)
 
-* • Braces {} signify a block of code. The curly braces enclose the code for a specific method or the code for an entire class. (These are just some of the uses for curly braces.)
-* • Parentheses ( ) are used to indicate input data (also called “arguments”) that can be passed into a method.
-* • Semicolons (;) signify the end of a statement.
-* • Commas (,) can separate multiple arguments and values.
-* • Single quotation marks (' ') define single characters.
-* • Double quotation marks (" ") define a string of multiple characters.
-* • Double forward slashes (//) indicate a single-line comment.
+*  Braces {} signify a block of code. The curly braces enclose the code for a specific method or the code for an entire class. (These are just some of the uses for curly braces.)
+*  Parentheses ( ) are used to indicate input data (also called “arguments”) that can be passed into a method.
+*  Semicolons (;) signify the end of a statement.
+*  Commas (,) can separate multiple arguments and values.
+*  Single quotation marks (' ') define single characters.
+*  Double quotation marks (" ") define a string of multiple characters.
+*  Double forward slashes (//) indicate a single-line comment.
 
 ###Palabras reservadas 
 
@@ -174,7 +192,5 @@ class MonkeyInners
     String inners = "This is an inner!";
 }
 ```
-
-_______________________________________________________________
-
+______________________________________________________________
 
