@@ -40,13 +40,6 @@ La distincion entre ellas es el alcance (**scope**) de cada una, es decir el amb
 *  Double quotation marks (" ") define a string of multiple characters.
 *  Double forward slashes (//) indicate a single-line comment.
 
-###Palabras reservadas 
-
-Java define una serie de palabras para la identificación de operaciones, métodos, clases etc con el fin de que el compilador pueda entender los procesos que se están desarrollando... estas palabras no pueden ser usadas por el desarrollador para nombres de métodos, variables, clases entre otras, pues como se mencionó cada una tiene un objetivo dentro del lenguaje ([Su uso aqui](ApendiceB))
-
-![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
-
-
 ###Poniendolo todo junto
 
 
@@ -80,6 +73,26 @@ El [modificadores] variable es opcional (indicado por los corchetes) y puede ser
 son como sigue:
   - Los nombres de clase deben ser sustantivos, en caso mixto, con la primera letra de cada palabra mayúscula (por ejemplo, MiClase).
 - Los nombres de clase deben contener palabras completas. Evitar siglas y abreviaturas (a menos la abreviatura está mucho más extendido que el de la forma larga, tales como JVM o UML).
+
+
+Finalmente y no menos importante lso comentarios
+
+
+* en una sola liena
+public int shirtID = 0; // Default ID for the shirt
+public double price = 0.0; // Default price for all shirts
+// The color codes are R=Red, B=Blue, G=Green
+* Multiples lineas (Traditional):
+/*******************************************
+* Attribute Variable Declaration Section *
+*******************************************/
+
+
+###Palabras reservadas 
+
+Java define una serie de palabras para la identificación de operaciones, métodos, clases etc con el fin de que el compilador pueda entender los procesos que se están desarrollando... estas palabras no pueden ser usadas por el desarrollador para nombres de métodos, variables, clases entre otras, pues como se mencionó cada una tiene un objetivo dentro del lenguaje ([Su uso aqui](ApendiceB))
+
+![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
 
 
@@ -234,4 +247,7 @@ class MonkeyInners
 }
 ```
 ______________________________________________________________
+
+
+
 
