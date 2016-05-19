@@ -5,10 +5,10 @@
   + [Lesson 1](Modulo-1) :memo: 
   + [Lesson 2](Modulo-2) :memo: 
   + [Lesson 3](Module3) :memo:
+  + [Practice 1](Practice-1) :computer:  
   + [Lesson 4](Module-4) :memo: 
   * [git](Git) :bulb:  
 * Día 2
-  + [Practice 1](Practice-1) :computer:  
   + [Lesson 5](Modulo-5) :memo:
   + [Lesson 6](Modulo-6) :memo:
   + [git comando basicos](git-2)
