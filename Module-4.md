@@ -46,7 +46,48 @@ Java define una serie de palabras para la identificación de operaciones, métod
 
 ![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
-##Convención de codificación en JAVA
+
+###Poniendolo todo junto
+
+
+* ***Sintaxis*** para declarar una clase:
+[modificador de acceso] class NombreDeLaClase
+* Ejemplo de Clase:
+
+```java
+public class Shirt{
+   public double price;
+   public void setPrice(double priceArg){
+     price = priceArg;
+   }
+}
+```
+
+Se debe declarar una clase para cada clase que se diseñó en el dominio del problema. Para cada clase, debe escribir una declaración de la clase. 
+
+La sintaxis para declarar una clase es:
+[Modificadores] class_identifier clase
+• El [modificadores de acceso] variable determina la accesibilidad que tienen otras clases de esta
+clase. 
+
+*Modificadores se presentan en detalle más adelante en este curso.*
+
+El [modificadores] variable es opcional (indicado por los corchetes) y puede ser pública, abstracta o final. Por ahora, utilizar el modificador público.
+
+* La clase de palabras clave le dice al compilador que el bloque de código es una declaración de la clase. Palabras clave son palabras que están reservadas por el lenguaje de programación Java para ciertas construcciones.
+
+* El identificador de clase es el nombre que le dan a la clase. directrices de denominación de clase
+son como sigue:
+  - Los nombres de clase deben ser sustantivos, en caso mixto, con la primera letra de cada palabra mayúscula (por ejemplo, MiClase).
+- Los nombres de clase deben contener palabras completas. Evitar siglas y abreviaturas (a menos la abreviatura está mucho más extendido que el de la forma larga, tales como JVM o UML).
+
+
+
+##Ya Podemos empezar... pero....
+
+
+
+###Convención de codificación en JAVA
 
 Existe [convenciones de codificación de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) que todo programador java debe conocer mínimamente
 
