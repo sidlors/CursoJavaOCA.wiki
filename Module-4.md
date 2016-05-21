@@ -94,7 +94,26 @@ Java define una serie de palabras para la identificación de operaciones, métod
 
 ![](http://3.bp.blogspot.com/-zXl8JvxjXDk/U1Kb-i-cvlI/AAAAAAAACxQ/91EUaMWb8bg/s1600/palabras+reservadas.jpg)
 
+###El metodo main
 
+Un método especial que la JVM es el main y es aquel metodo que se reconoce como el punto de partida para todos los programas de la tecnología Java que se ejecuta desde una línea de comandos
+
+* Sintaxis:
+
+public static void main (String [] args)
+
+Cualquier programa que desea ejecutar desde una línea de comandos o un símbolo debe tener un método principal.
+¿Sabías? Muchas de las clases Java que los ingenieros crean no se ejecutan dentro de un sistema operativo (OS). Recuerde que los applets? Los applets se ejecutan dentro de un navegador web y tienen su propio método de partida única.
+
+
+La sintaxis del método principal es:
+void Main (args String []) public static
+El principal método se adhiere a la sintaxis para todos los métodos descritos anteriormente.
+Específicamente:
+• El método main contiene dos modificadores obligatorios que sea público y estático.
+• El método main no devuelve ningún valor, por lo que tiene un tipo de retorno void.
+• El método main tiene un identificador de método (nombre) de "main".
+• El método main acepta cero o más objetos de tipo String (String args []). Esta sintaxis le permite escribir en los valores en la línea de comandos para ser utilizado por el programa mientras se está ejecutando.
 
 ##Ya Podemos empezar... pero....
 
