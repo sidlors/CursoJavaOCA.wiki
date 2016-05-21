@@ -1,3 +1,13 @@
+#Programas Para este curso Utiles
+Indispensables
+1. JDK 7
+2. NetBeans
+
+Opcionales
+
+1. Jeliot
+
+
 #Java SE Development Kid 7 (Aka JDK 7)
 
 
