@@ -1,17 +1,18 @@
 #Programas Para este curso Utiles
-Indispensables
+##Indispensables
+
 1. JDK 7
 2. NetBeans
 
-Opcionales
+##Opcionales
 
 1. Jeliot
 
 
-#Java SE Development Kid 7 (Aka JDK 7)
+##Java SE Development Kid 7 (Aka JDK 7) Guia de instalcion
 
 
-##En windows
+###En windows
 
 [JDK 7](http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html)
 
