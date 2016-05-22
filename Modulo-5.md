@@ -23,3 +23,18 @@
 
 
 ##Datos Primitivos
+
+Al describir los tipos de datos primitivos
+
+* Tipos enteros (byte, short, int y long)
+* Tipos de punto flotante (float y double)
+* Tipo de Pruebas (char)
+* Tipo lógico (booleano)
+
+###Enteros
+![](https://snag.gy/UJBy7c.jpg)
+![](https://snag.gy/KHXmCj.jpg)
+
+###Punto Flotantes
+
+![](https://snag.gy/wn45Nr.jpg)
