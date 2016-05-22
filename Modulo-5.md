@@ -71,9 +71,18 @@ Al describir los tipos de datos primitivos
 ![](https://snag.gy/Mgvctb.jpg)
 
 
-###Como se almacena en tiempo de ejecucion las variables
+###Como se almacena en tiempo de ejecución las variables
 
 ![](https://snag.gy/GAalgO.jpg)
 
 ##Operadores
 
+![](https://snag.gy/f3j67k.jpg)
+![](https://snag.gy/JpyKR8.jpg)
+
+![](https://snag.gy/GoLDXM.jpg)
+![](https://snag.gy/bY9DwV.jpg)
+
+###Orden de importancia 
+
+![](https://snag.gy/gTWvdo.jpg)
