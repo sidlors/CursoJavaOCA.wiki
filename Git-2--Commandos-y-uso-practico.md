@@ -1,9 +1,9 @@
 #Vamos entender git
 
-Hay dos formas de iniciar un repositorio
+Tenemos dos formas de iniciar un repositorio
 
-1. Con  el comando git init que tendria en nuestra maquina el proyecto a compartir en github
-1. Clonando un repositorio (Asi es como iniciamos nosotros) de github
+1. Con  el comando git init que crearia un repositorio local
+1. Clonando un repositorio remoto existente de github (Asi es como inicimos en nuestras practicas)
 
 Una vez que ya tenemos nuestro repositorio (es decir una carpeta .git con la informacion de nuestro repositorio)
 
@@ -25,7 +25,13 @@ Agregaria al ***stage area***  aquellos cambios agregados se agruparan y se conf
 
 >git commit
 
-es importante que los cambios que concideremos una unidad completa de modificaciones al proyecto
+es importante que los cambios que concideremos sean *"commiteadas"* en una unidad completa de modificaciones al proyecto
+
+Siempre que hagamos un commit se creara una historia en el log del repositorio, para consultarlo tenemos el comando
+
+>git log
+
+
 
 ![](https://i.imgsafe.org/dba80f8.jpg)
 
