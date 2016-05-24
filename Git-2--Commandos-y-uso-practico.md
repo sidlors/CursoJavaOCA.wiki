@@ -1,3 +1,41 @@
+#Vamos entender git
+
+Hay dos formas de iniciar un repositorio
+
+1. Con  el comando git init que tendria en nuestra maquina el proyecto a compartir en github
+1. Clonando un repositorio (Asi es como iniciamos nosotros) de github
+
+Una vez que ya tenemos nuestro repositorio (es decir una carpeta .git con la informacion de nuestro repositorio)
+
+Lo que hariamos sera hacer modificaciones, eliminar y/o agregar archivos a nuestro repositorio.
+
+###¿Como trabajamos con esos cambios?
+
+El comando 
+
+>git status
+
+Nos muestra el estado del repositorio, es decir que archivos han sido tocados con respecto a la ultima actualizacion que hemos dado al repositorios (HEAD)
+
+Sera nuestra tarea como desarrolladores analisar esta salida y seleccionar aquellos archivos que queremos agregar al ***stage area***  
+
+> git add <<file.ext or Folder>>
+
+Agregaria al ***stage area***  aquellos cambios agregados se agruparan y se confirmaran con con el  commando 
+
+>git commit
+
+es importante que los cambios que concideremos una unidad completa de modificaciones al proyecto
+
+![](https://i.imgsafe.org/dba80f8.jpg)
+
+
+
+![](https://snag.gy/8te06C.jpg)
+
+
+
+
 Estos tres comandos tienen propósitos completamente diferentes. No son ni remotamente parecido.
 
 ##git revert
