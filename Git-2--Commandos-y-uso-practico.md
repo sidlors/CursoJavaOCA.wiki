@@ -21,7 +21,7 @@ Nos muestra el estado del repositorio, es decir que archivos han sido tocados co
 
 Sera nuestra tarea como desarrolladores analizar esta salida y seleccionar aquellos archivos que queremos agregar al ***stage area*** , esto se logra con el commando
 
-> git add <<file.ext or Folder>>
+> git add \<\<file.ext or Folder\>\>
 
 una vez que seleccionamos que archivos queremos poner en el ***stage area*** confirmaran con con el  commando 
 
