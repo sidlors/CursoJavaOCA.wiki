@@ -41,19 +41,19 @@ Siempre que hagamos un commit se creara una historia en el log del repositorio, 
 
 ![](https://snag.gy/8te06C.jpg)
 
-###BestPractices--
+###--BestPractices--
 
 ![](https://snag.gy/xleQgK.jpg)
 ![](https://snag.gy/vK2eTs.jpg)
 ![](https://snag.gy/qDx2n4.jpg)
 
-###WorkFlow
+###--WorkFlow--
 
 ![](https://snag.gy/8te06C.jpg)
 ![](https://snag.gy/hCxRnL.jpg)
 ![](https://snag.gy/nXQNiW.jpg)
 
-###Cheat
+###--Cheat--
 ![](https://snag.gy/IWMeqk.jpg)
 
 
