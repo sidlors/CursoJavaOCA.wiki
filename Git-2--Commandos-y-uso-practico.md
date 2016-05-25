@@ -7,7 +7,9 @@ Tenemos dos formas de iniciar un repositorio
 
 Una vez que ya tenemos nuestro repositorio (es decir una carpeta .git con la informacion de nuestro repositorio)
 
-Lo que hariamos sera hacer modificaciones, eliminar y/o agregar archivos a nuestro repositorio.
+Lo que comunmente hariamos a los archivos de nuestro repositorio serian modificaciones, eliminar y/o agregar archivos.
+
+es decir, realizarle cambios y almacenar estos cambios en el historial del controlador de versiones git para finalmente confirmar estos cambios en github nuestro repositorio central/remoto.
 
 ###¿Como trabajamos con esos cambios?
 
@@ -15,13 +17,13 @@ El comando
 
 >git status
 
-Nos muestra el estado del repositorio, es decir que archivos han sido tocados con respecto a la ultima actualizacion que hemos dado al repositorios (HEAD)
+Nos muestra el estado del repositorio, es decir que archivos han sido tocados con respecto a la ultima actualizacion que hemos dado al repositorios local(HEAD)
 
-Sera nuestra tarea como desarrolladores analisar esta salida y seleccionar aquellos archivos que queremos agregar al ***stage area***  
+Sera nuestra tarea como desarrolladores analizar esta salida y seleccionar aquellos archivos que queremos agregar al ***stage area*** , esto se logra con el commando
 
 > git add <<file.ext or Folder>>
 
-Agregaria al ***stage area***  aquellos cambios agregados se agruparan y se confirmaran con con el  commando 
+una vez que seleccionamos que archivos queremos poner en el ***stage area*** confirmaran con con el  commando 
 
 >git commit
 
@@ -39,7 +41,20 @@ Siempre que hagamos un commit se creara una historia en el log del repositorio, 
 
 ![](https://snag.gy/8te06C.jpg)
 
+###BestPractices--
 
+![](https://snag.gy/xleQgK.jpg)
+![](https://snag.gy/vK2eTs.jpg)
+![](https://snag.gy/qDx2n4.jpg)
+
+###WorkFlow
+
+![](https://snag.gy/8te06C.jpg)
+![](https://snag.gy/hCxRnL.jpg)
+![](https://snag.gy/nXQNiW.jpg)
+
+###Cheat
+![](https://snag.gy/IWMeqk.jpg)
 
 
 Estos tres comandos tienen propósitos completamente diferentes. No son ni remotamente parecido.
