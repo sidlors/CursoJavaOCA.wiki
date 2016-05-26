@@ -29,6 +29,11 @@
   + [Lesson 13](Modulo-13)
   + [Lesson 14](Modulo-14)
 
+* Día 6 (Fuera de la certificacion)
+  + [Principios de Buen diseño](Solid)
+  + [Patrones de Diseño](Patrones)
+  + [Spring](Spring)
+  + [Hibernate ORM](Hibernate)
 
 * [Apendice A Bibliografia](Apendice-A-(Bibliografia))
 * [Apendice B Palabras Reservadas](ApendiceB)
