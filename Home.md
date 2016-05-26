@@ -12,9 +12,7 @@ Presentación de los participantes
 * ¿Tienes experiencias relacionadas con la programación?
 * ¿Qué es lo que conoces acerca de la Tecnología Java?
 * ¿Qué es lo que te gustaría saber?
-* ¿Cómo se desarrollarán las sesiones?
-* ¿Cómo se realizará la evaluación?
-* ¿Cómo voy a consultar la página de Internet?
+
 
 ###Apuntate!! :notebook: 
 
