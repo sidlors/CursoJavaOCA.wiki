@@ -17,6 +17,7 @@
   + [git comando basicos](git-2)
   + [Lesson 7](Module-7)
   + [Lesson 8](Module-8)
+  + [Practice 3 y Jeliot](Practice-3) 💻 
 
 * Día 4
   + [Lesson 9](Module-9)
