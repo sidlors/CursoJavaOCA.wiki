@@ -1,3 +1,9 @@
+#Topics
+
+* • Encapsulation
+* • Constructors
+
+
 #Ciclos
 
 Los ciclos son estructuras de código que nos permiten representar situaciones como “mandar a cada cliente un e-mail con las ofertas del mes” o “mientras haya papas en el cajón, tengo que pelarlas”. 
