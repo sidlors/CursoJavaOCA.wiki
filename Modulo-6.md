@@ -17,6 +17,7 @@ public class Shirt {
   // The color codes are R=Red, B=Blue, G=Green, U=Unset
   public char colorCode = 'U';
   public double price = 0.0; // Default price all items
+
   // This method displays the details for an item
   public void display() {
     System.out.println("Item ID: " + shirtID);
@@ -27,7 +28,7 @@ public class Shirt {
 } // end of class
 ```
 
-###Instanciacion
+###Instanciacion de un Objeto
 
 ![](https://snag.gy/IorbSU.jpg)
 
