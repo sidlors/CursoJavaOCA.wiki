@@ -68,6 +68,26 @@ Declarar, instanciar e inicializar una variable de referencia de objeto:
 
 ![](https://i.imgsafe.org/8f73979.jpg)
 
-Supongamos que
+Supongamos que igualamos las variables  ***myShirt=yourShirt***
 
 ![](https://i.imgsafe.org/fd031a3.jpg)
+
+
+###Uso de la Clase String
+
+El tipo de Dato String en java es especial por dos cosas
+
+* Se puede instanciar sin la palabra new
+* Un objetro de tipo String es *inmutable*, es decir no se puede cambiar
+ + En realidad cuando usamos el operador de concatenacion *+* lo que java hace por nosotros es crear un nuevo objeto cuyo valor es la union de los dos mensajes.
+
+```java
+String theirNames;
+String name1 = "Fred"
+theirNames = name1 + " and " +"Anne Smith";
+```
+
+¿Cuantos obejtos de tipor String se acaban de crear con las sentencias anteriores?
+
+:eyes:  Por ello no es buena practica usar el operador "+" muchas veces, si es asi hay otras alternativas como veremos mas adelante
+
