@@ -42,9 +42,28 @@ Tenga en cuenta que, como se indica en la diapositiva, la forma en que el operad
 
 (Las declaraciones se terminaron con el símbolo de punto y coma y no son las mismas que las líneas. El final de una línea no significa nada para el compilador de Java; sólo ayuda a que el código sea más legible.)
 
-
-📝 
+:memo: 
 >El operador de asignación para la asignación de objetos a las referencias es exactamente la misma que la
 >operador de asignación para asignar valores simples. No se debe confundir con el símbolo == (igualdad).
 >Usted aprenderá más adelante lo que el símbolo de la igualdad se utiliza en Java.
+
+```java
+Shirt myShirt;
+myShirt =new Shirt();
+```
+
+En la primer linea tenemos la declaracion de una referencia a un objeto, en este caso al objeto Shrit
+
+En la segunda linea tenemos la creacion de una instancia del objeto Shirt; Luego en la misma linea, tenemos la asignacion del objeto a la referencia(variable) myShirt.
+
+Declarar e inicializar una variable de referencia es muy similar a declarar e inicializar una variable primitiva.
+
+La diferencia principal es que es necesario crear una instancia de objeto (de una clase) de la referencia variable que apunta a antes de poder inicializar la instancia de objeto.
+
+Declarar, instanciar e inicializar una variable de referencia de objeto:
+
+1. Declarar una referencia al objeto especificando su identificador y el tipo de objeto que el puntos de referencia a (la clase del objeto).
+2. Crear la instancia del objeto mediante el uso de la nueva palabra clave.
+3. Inicializar la variable de referencia de objeto asignando el objeto a la referencia de objeto variable.
+
 
