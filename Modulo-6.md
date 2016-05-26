@@ -66,4 +66,8 @@ Declarar, instanciar e inicializar una variable de referencia de objeto:
 2. Crear la instancia del objeto mediante el uso de la nueva palabra clave.
 3. Inicializar la variable de referencia de objeto asignando el objeto a la referencia de objeto variable.
 
+![](https://i.imgsafe.org/8f73979.jpg)
 
+Supongamos que
+
+![](https://i.imgsafe.org/fd031a3.jpg)
