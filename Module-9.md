@@ -1,8 +1,11 @@
 #Topics
 
-* • Encapsulation
-* • Constructors
-
+* • Create a while loop
+* • Develop a for loop
+* • Nest a for loop and a while loop
+* • Use an array in a for loop
+* • Code and nest a do/while loop
+* • Compare loop constructs
 
 #Ciclos
 
