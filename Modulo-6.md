@@ -91,3 +91,22 @@ theirNames = name1 + " and " +"Anne Smith";
 
 :eyes:  Por ello no es buena practica usar el operador "+" muchas veces, si es asi hay otras alternativas como veremos mas adelante
 
+###Metodos Utiles de lso Objetos String
+
+Method calls returning objects:
+String greet = " HOW ".trim();
+String lc = greet + "DY".toLowerCase();
+Or
+String lc = (greet + "DY").toLowerCase();
+
+
+##Uso de la documentacion Java API
+
+Java documentación de la API consiste en un conjunto de páginas web;
+
+* Las listas de todas las clases en la API
+  - Las descripciones de lo que hace la clase
+  - Lista de los constructores, métodos y campos para la clase
+* Altamente hipervínculo para mostrar las interconexiones entre clases y para facilitar las operaciones de búsqueda
+* Disponible en la página web de Oracle: http://download.oracle.com/javase/7/docs/api/index.html
+
