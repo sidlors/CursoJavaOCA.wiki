@@ -33,7 +33,7 @@ Siempre que hagamos un commit se creara una historia en el log del repositorio, 
 
 >git log
 
-
+En resumen el flujo basico es asi:
 
 ![](https://i.imgsafe.org/dba80f8.jpg)
 
@@ -43,8 +43,15 @@ Siempre que hagamos un commit se creara una historia en el log del repositorio, 
 
 ###--BestPractices--
 
+Debes procurar seguir las siguientes buenas practicas
+
 ![](https://snag.gy/xleQgK.jpg)
+
+Continuando
 ![](https://snag.gy/vK2eTs.jpg)
+
+y finalmente
+
 ![](https://snag.gy/qDx2n4.jpg)
 
 ###--WorkFlow--
