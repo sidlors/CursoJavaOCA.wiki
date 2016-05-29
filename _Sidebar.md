@@ -14,7 +14,7 @@
   + [Practice 2](Practice-2) :computer:  
 * Día 3
   + [Lesson 6](Modulo-6) :memo:
-  + [git comando basicos](git-2)
+  + [git comando basicos](Git-2--Commandos-y-uso-practico)
   + [Lesson 7](Module-7)
   + [Lesson 8](Module-8)
   + [Practice 3 y Jeliot](Practice-3) 💻 
