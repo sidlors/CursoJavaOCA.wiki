@@ -54,10 +54,12 @@ y finalmente
 
 ![](https://snag.gy/qDx2n4.jpg)
 
-###--WorkFlow--
+##--WorkFlow Branche & Merge--
 
-![](https://snag.gy/8te06C.jpg)
+
 ![](https://snag.gy/hCxRnL.jpg)
+
+
 ![](https://snag.gy/nXQNiW.jpg)
 
 ###--Cheat--
