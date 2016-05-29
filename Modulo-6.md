@@ -93,13 +93,13 @@ theirNames = name1 + " and " +"Anne Smith";
 
 ###Metodos Utiles de lso Objetos String
 
-Method calls returning objects:
+
 ```java
 String greet = " HOW ".trim();
 String lc = greet + "DY".toLowerCase();
 //Or
 String lc = (greet + "DY").toLowerCase();
-``
+```
 
 ##Uso de la documentación Java API
 
