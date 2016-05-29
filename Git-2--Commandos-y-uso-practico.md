@@ -48,18 +48,19 @@ Debes procurar seguir las siguientes buenas practicas
 ![](https://snag.gy/xleQgK.jpg)
 
 Continuando
+
 ![](https://snag.gy/vK2eTs.jpg)
 
 y finalmente
 
 ![](https://snag.gy/qDx2n4.jpg)
 
-##--WorkFlow Branche & Merge--
+### --WorkFlow Branche & Merge--
 
 
 ![](https://snag.gy/hCxRnL.jpg)
 
---WorkFlow Remote Repository--
+### --WorkFlow Remote Repository--
 
 ![](https://snag.gy/nXQNiW.jpg)
 
