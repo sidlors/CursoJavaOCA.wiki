@@ -59,11 +59,12 @@ y finalmente
 
 ![](https://snag.gy/hCxRnL.jpg)
 
+--WorkFlow Remote Repository--
 
 ![](https://snag.gy/nXQNiW.jpg)
 
 ###--Cheat--
-![](https://snag.gy/IWMeqk.jpg)
+![](https://snag.gy/snY3mP.jpg)
 
 
 Estos tres comandos tienen propósitos completamente diferentes. No son ni remotamente parecido.
