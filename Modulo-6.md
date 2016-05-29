@@ -78,8 +78,8 @@ Supongamos que igualamos las variables  ***myShirt=yourShirt***
 El tipo de Dato String en java es especial por dos cosas
 
 * Se puede instanciar sin la palabra new
-* Un objetro de tipo String es *inmutable*, es decir no se puede cambiar
- + En realidad cuando usamos el operador de concatenacion *+* lo que java hace por nosotros es crear un nuevo objeto cuyo valor es la union de los dos mensajes.
+* Un objeto de tipo String es *inmutable*, es decir no se puede cambiar
+ + En realidad cuando usamos el operador de concatenación *+* lo que java hace por nosotros es crear un nuevo objeto cuyo valor es la union de los dos mensajes.
 
 ```java
 String theirNames;
@@ -87,26 +87,46 @@ String name1 = "Fred"
 theirNames = name1 + " and " +"Anne Smith";
 ```
 
-¿Cuantos obejtos de tipor String se acaban de crear con las sentencias anteriores?
+¿Cuantos objetos de tipo String se acaban de crear con las sentencias anteriores?
 
 :eyes:  Por ello no es buena practica usar el operador "+" muchas veces, si es asi hay otras alternativas como veremos mas adelante
 
 ###Metodos Utiles de lso Objetos String
 
 Method calls returning objects:
+```java
 String greet = " HOW ".trim();
 String lc = greet + "DY".toLowerCase();
-Or
+//Or
 String lc = (greet + "DY").toLowerCase();
+``
 
-
-##Uso de la documentacion Java API
+##Uso de la documentación Java API
 
 Java documentación de la API consiste en un conjunto de páginas web;
 
 * Las listas de todas las clases en la API
   - Las descripciones de lo que hace la clase
   - Lista de los constructores, métodos y campos para la clase
-* Altamente hipervínculo para mostrar las interconexiones entre clases y para facilitar las operaciones de búsqueda
+* hipervínculos para mostrar las interconexiones entre clases y para facilitar las operaciones de búsqueda
 * Disponible en la página web de Oracle: http://download.oracle.com/javase/7/docs/api/index.html
+
+###StringBuilder
+
+StringBuilder mutable ofrece una alternativa a la cadena.
+
+* ¿Es una clase normal, utilizar el *new* para crear una instancia.
+* Tiene amplio conjunto de métodos para añadir, insertar, eliminar
+* Muchos métodos devuelven referencia al objeto actual; (Aqui esta la diferencia de costo de instancias)
+* Se pueden crear con una capacidad inicial que mejor se adapte a la necesitad
+* Sin enmbargo String sigue siendo necesaria porque:
+  - Puede ser más seguro utilizar un objeto inmutable
+  - Una clase en la API puede requerir una cadena
+  - Tiene muchos más métodos no disponibles en StringBuilder
+
+![](https://snag.gy/d5bynG.jpg)
+
+###VS
+
+![](https://snag.gy/kyhPVA.jpg)
 
