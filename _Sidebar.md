@@ -23,6 +23,7 @@
   + [Lesson 9](Module-9)
   + [Lesson 10](Modulo-10)
   + [Lesson 11](Modulo-11)
+  + [Practice 4](Practice-4)
 
 * Día 5
   + [Lesson 12](Module-12)
