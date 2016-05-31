@@ -17,7 +17,7 @@
   + [git comando basicos](Git-2--Commandos-y-uso-practico)
   + [Lesson 7](Module-7) 📝 
   + [Lesson 8](Module-8)
-  + [Practice 3 y Jeliot](Practice-3) 💻 
+  + [Practice 3](Practice-3) 💻 
 
 * Día 4
   + [Lesson 9](Module-9)
