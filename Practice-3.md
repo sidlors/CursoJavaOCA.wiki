@@ -10,7 +10,7 @@ Java Application
 
 Para esta practica vamos a crear un nuevo proyecto en netbeans, pero el directorio donde vas a crear la practica sera el siguiente
 
-***/Users/invited/git/PracticasOCA/Practica3/<<tuUsuarioGithub>>***
+***/Users/invited/git/PracticasOCA/Practica3/\<\<tuUsuarioGithub\>\>***
 
 ![](https://snag.gy/I5RwGD.jpg)
 
