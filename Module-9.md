@@ -1,11 +1,11 @@
 #Topics
 
-* • Create a while loop
-* • Develop a for loop
-* • Nest a for loop and a while loop
-* • Use an array in a for loop
-* • Code and nest a do/while loop
-* • Compare loop constructs
+* Crear un ciclo while
+* Desarrollar un ciclo for
+* Anidar un for y un while 
+* Usar un array en un for
+* Crear y mostar do/while
+* Comparar tipos de ciclos
 
 #Ciclos
 
