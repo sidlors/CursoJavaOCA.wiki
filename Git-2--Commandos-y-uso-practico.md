@@ -23,19 +23,27 @@ Sera nuestra tarea como desarrolladores analizar esta salida y seleccionar aquel
 
 > git add \<\<file.ext or Folder\>\>
 
-una vez que seleccionamos que archivos queremos poner en el ***stage area*** confirmaran con con el  commando 
+Si lo que quieres es eliminarlo del stage area
 
->git commit
+> git chechout --<<Nombre del archivo>>
 
-es importante que los cambios que concideremos sean *"commiteadas"* en una unidad completa de modificaciones al proyecto
+Una vez que seleccionamos que archivos queremos poner en el ***stage area*** confirmaran con con el  commando 
+
+>git commit -m "Un mensaje Descriptivo"
+
+Si lo que deseas es deshacer el commit usa (Solo se quita del area de commits, mas no se deshasen los cambios)
+
+>git reset HEAD
+
+es importante que los cambios que consideremos sean *"commiteadas"* en una unidad completa de modificaciones al proyecto
 
 Siempre que hagamos un commit se creara una historia en el log del repositorio, para consultarlo tenemos el comando
 
->git log
+>git log --oneline --decorate --all --graph  
 
 En resumen el flujo basico es asi:
 
-![](https://i.imgsafe.org/dba80f8.jpg)
+![](http://i.stack.imgur.com/XwVzT.png)
 
 
 
