@@ -22,6 +22,8 @@ _____________
 
 ![](https://snag.gy/MazGk9.jpg)
 
+![](https://snag.gy/20pb6C.jpg)
+
 ![](https://snag.gy/dZ9LlU.jpg)
 
 ![](https://snag.gy/KblsOv.jpg)
@@ -37,3 +39,15 @@ ________________
 
 ![](https://snag.gy/pAaYLx.jpg)
 
+
+###La clase ArrayList
+
+Los Arrays no son la única manera de almacenar listas de datos relacionados:
+
+* ArrayList es uno de un número de clases de lista.
+* Dispone de un conjunto de métodos útiles para la gestión de sus elementos:
+  - Add (), get (), remove (), indexOf () y muchos otros
+* No es necesario especificar un tamaño cuando se instancia un ArrayList:
+  - A medida que agrega más elementos, el ArrayList crecerá a medida necesario.
+  - Puede especificar una capacidad inicial, pero no es obligatorio hacerlo.
+* Es capaz de almacenar sólo los objetos, no primitivos.
