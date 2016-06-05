@@ -16,16 +16,17 @@
   + [Lesson 6](Modulo-6) :memo:
   + [git comando basicos](Git-2--Commandos-y-uso-practico)
   + [Lesson 7](Module-7) :memo:  
-  + [Lesson 8](Module-8)
+  + [Lesson 8](Module-8) 📝 
   + [Practice 3](Practice-3) :computer: 
 
 * Día 4
-  + [Lesson 9](Module-9)
-  + [Lesson 10](Modulo-10)
-  + [Lesson 11](Modulo-11)
-  + [Practice 4](Practice-4)
+  + [Lesson 9](Module-9) 📝 
+  + [Lesson 10](Modulo-10) 📝 
+  + [Practice 4](Practice-4) 💻 
 
 * Día 5
+
+  + [Lesson 11](Modulo-11)
   + [Lesson 12](Module-12)
   + [Lesson 13](Modulo-13)
   + [Lesson 14](Modulo-14)
