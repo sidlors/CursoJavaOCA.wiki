@@ -16,16 +16,16 @@
   + [Lesson 6](Modulo-6) :memo:
   + [git comando basicos](Git-2--Commandos-y-uso-practico)
   + [Lesson 7](Module-7) :memo:  
-  + [Lesson 8](Module-8) 📝 
+  + [Lesson 8](Module-8) :memo: 
   + [Practice 3](Practice-3) :computer: 
 
 * Día 4
-  + [Lesson 9](Module-9) 📝 
-  + [Lesson 10](Modulo-10) 📝 
-  + [Practice 4](Practice-4) 💻 
+  + [Lesson 9](Module-9) :memo: 
+  + [Lesson 10](Modulo-10) :memo: 
+  + [Practice 4](Practice-4) :computer: 
 
 * Día 5
-  + [Primer Simulador!!](Simulador1)
+  + [Primer Simulador!!](Simulador1) :question: :question: 
 
   + [Lesson 11](Modulo-11)
   + [Lesson 12](Module-12)
@@ -33,6 +33,7 @@
   + [Lesson 14](Modulo-14)
 
 * Día 6 (Fuera de la certificacion)
+  + [Segundo Simulador!!](Simulador2) :question: :question: 
   + [Principios de Buen diseño](Solid)
   + [Patrones de Diseño](Patrones)
   + [Spring](Spring)
