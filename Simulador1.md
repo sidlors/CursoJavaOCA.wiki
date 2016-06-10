@@ -1,6 +1,6 @@
 Es momento de hacer un repaso de lo estudiado
 
-1.- [Descarga el primer Simulador](https://drive.google.com/file/d/0B1ZDulbxrdz6ZlgwejZ3X3R2NU0/view?usp=sharing)
+1.- [Descarga el primer Simulador](https://onedrive.live.com/redir?resid=79346CB5E7426B62!4828&authkey=!AJxmULRPx1u7_jo&ithint=file%2czip)
 
 2.- Descomprime y ejecuta el .exe
 
