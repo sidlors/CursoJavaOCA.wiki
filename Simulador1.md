@@ -1,6 +1,6 @@
 Es momento de hacer un repaso de lo estudiado
 
-1.- [Descarga el primer Simulador](https://www.dropbox.com/s/y3vq8zuvux19cci/PrimerSimulador.zip?dl=0)
+1.- [Descarga el primer Simulador](https://drive.google.com/file/d/0B1ZDulbxrdz6ZlgwejZ3X3R2NU0/view?usp=sharing)
 
 2.- Descomprime y ejecuta el .exe
 
