@@ -32,11 +32,9 @@ Una vez que seleccionamos que archivos queremos poner en el ***stage area*** con
 
 ###git checkout
 
-El comando git checkout sirve para movernos atravez de archivos, commits sobre branches.
+El comando git checkout sirve para movernos atravez de archivos, commits o  atravez de _branches_.
 
-Un checkout hace que todo el directorio de trabajo regrese al estado X. 
-
-Esto puede ser util para estar en un estado viejo de nuestro proyecto sin alterar su estado actual de ninguna manera.
+Un checkout hace que en el area de trabajo regrese al estado X. Esto puede ser util para estar en un estado anterior de nuestro proyecto sin alterar el estado actual.
 
 _$ checkout -- \<\<file\>\>_ permite ver una versión antigua de ese archivo en particular, dejando el resto de su directorio de trabajo sin tocar.
 
