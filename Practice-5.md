@@ -73,7 +73,12 @@ public class AppMainTest {
 ![](https://snag.gy/aKx974.jpg)
 
 Revisa nuevamente todas tus clases, aquellas partes en color rosa son por las que tu pruena unitaria _**no pasa**_
-Las partes de color verde son por donde si pasa, tu tarea:
+
+Las partes de color verde son por donde si pasa
+
+![](https://snag.gy/y1ejHP.jpg)
+
+### TU TAREA
 
 **Legar a una covertura total de tu proyecto de un 70% minimo**
 
