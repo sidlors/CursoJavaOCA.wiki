@@ -26,14 +26,17 @@
 
 * Día 5
   + [Primer Simulador](Simulador1) :question: 
-
   + [Lesson 11](Modulo-11)
   + [Lesson 12](Module-12)
+  + [Practice 5](Practice-5) :computer: 
+
+* Día 6
+  + [Segundo Simulador](Simulador2) :question: 
   + [Lesson 13](Modulo-13)
   + [Lesson 14](Modulo-14)
 
-* Día 6 (Fuera de la certificacion)
-  + [Segundo Simulador](Simulador2) :question: 
+* Día 7 (Fuera de la certificacion)
+  + [Tercer Simulador](Simulador3) :question: 
   + [Principios de Buen diseño](Solid)
   + [Patrones de Diseño](Patrones)
   + [Spring](Spring)
