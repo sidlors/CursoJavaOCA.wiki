@@ -29,6 +29,17 @@ Si lo que quieres es eliminarlo del stage area
 
 Una vez que seleccionamos que archivos queremos poner en el ***stage area*** confirmaran con con el  commando 
 
+
+###git checkout
+
+El comando git checkout sirve para movernos atravez de archivos, commits sobre branches.
+
+Un checkout hace que todo el directorio de trabajo regrese al estado X. 
+
+Esto puede ser util para estar en un estado viejo de nuestro proyecto sin alterar su estado actual de ninguna manera.
+
+_$ checkout -- \<\<file\>\>_ permite ver una versión antigua de ese archivo en particular, dejando el resto de su directorio de trabajo sin tocar.
+
 >git commit -m "Un mensaje Descriptivo"
 
 Si lo que deseas es deshacer el commit usa (Solo se quita del area de commits, mas no se deshasen los cambios)
