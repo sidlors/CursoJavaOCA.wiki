@@ -77,6 +77,8 @@ Las partes de color verde son por donde si pasa, tu tarea:
 
 **Legar a una covertura total de tu proyecto de un 70% minimo**
 
+![](https://snag.gy/sv7A2h.jpg)
+
 Buena suerte!!
 
 
