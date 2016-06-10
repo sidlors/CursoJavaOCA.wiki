@@ -1,4 +1,4 @@
-Continuando con la practica 4, vamos a conocer un par de conceptos muy importantes
+Continuando con el codigo de la practica 4, vamos a conocer un par de conceptos muy importantes
 
 * Pruebas unitarias
 * Covertura de Codigo
