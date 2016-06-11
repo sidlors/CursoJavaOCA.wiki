@@ -41,30 +41,36 @@ Al terminar el curso, serás capaz de:
 * – Lesson 1: Introduction
 * – Lesson 2: Introducing the Java Technology
 * – Lesson 3: Thinking in Objects
-* – Lesson 4: Introducing the Java Language
+* - Practica2
 
 * Presentacion de github
 
 ### Day Two
-* - Practica1
+* - Practica 2
+* – Lesson 4: Introducing the Java Language
 * – Lesson 5: Working with Primitive Variables
-* – Lesson 6: Working with Objects
-* – Lesson 7: Using Operators and Decision Constructs (lesson only)
 
 ### Day Three
+* – Lesson 6: Working with Objects
 * – Lesson 7: Using Operators and Decision Constructs (practices only)
 * – Lesson 8: Creating and Using Arrays
-* – Lesson 9: Using Loop Constructs
+* - Practica 3
 
 ### Day Four
+* - Practica 4
+* – Lesson 9: Using Loop Constructs
 * – Lesson 10: Working with Methods and Method Overloading
-* – Lesson 11: Using Encapsulation and Constructors
-* – Lesson 12: Introducing Advanced Object-Oriented Concepts
+
 
 ### Day Five
+* – Lesson 11: Using Encapsulation and Constructors
+* – Lesson 12: Introducing Advanced Object-Oriented Concepts
+* - Practica 4 (Mejora)
+
+### Day Six
 * – Lesson 13: Handling Errors
 * – Lesson 14: The Big Picture
-
+* - Practica 4 (Mejora)
 
 ##4.- Metodologia de Este Curso
 
