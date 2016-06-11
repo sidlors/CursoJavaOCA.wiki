@@ -26,6 +26,6 @@ El ciclo for (para) es una de las estructuras más usadas en los lenguajes  de p
 
 
 El fragmento de código anterior suma los números 0, 1, 2 y 3 en la variable sum. La primera línea es la declaración e inicialización de la variable sumen 0. Luego tenemos el ciclo fordonde podemos apreciar la inicialización (int i = 0) dónde declaramos otra variable. Esta variable solo puede ser accedida por el código for. Separada por un punto y 
-coma tenemos la condición (i < 4), que dice si la variable ies menor a 4. 
+coma tenemos la condición (i < 4), que dice si la variable i es menor a 4. 
 
 Después, también separado por un punto y coma, encontramos el paso siguiente (i++) que en este caso dice “incrementar en 1 la variable i”
