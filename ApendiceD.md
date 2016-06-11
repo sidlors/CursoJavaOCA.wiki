@@ -2,6 +2,9 @@
 
 Realizar el diagramas de clase de la practica 4
 
+
+[Libro en Español](https://drive.google.com/open?id=0B1ZDulbxrdz6MGQtbnBlNFB4TTA)
+
 Te recomiendo usar
 
 https://www.gliffy.com/
