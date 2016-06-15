@@ -34,6 +34,7 @@
   + [Segundo Simulador](Simulador2) :question: 
   + [Lesson 13](Modulo-13)
   + [Lesson 14](Modulo-14)
+  + [Practice 6](Practice-6) :computer: 
 
 * Día 7 (Fuera de la certificacion)
   + [Tercer Simulador](Simulador3) :question: 
