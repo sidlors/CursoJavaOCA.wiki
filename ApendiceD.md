@@ -2,7 +2,9 @@
 
 Realizar el diagramas de clase de la practica 4
 
-[Guia Rapida de UMl](https://dzone.com/storage/assets/3980-rc112-010d-uml.pdf)
+[Guia Rapida de UML](https://dzone.com/storage/assets/3980-rc112-010d-uml.pdf)
+
+
 [Libro en Español](https://drive.google.com/open?id=0B1ZDulbxrdz6MGQtbnBlNFB4TTA)
 
 Te recomiendo usar
