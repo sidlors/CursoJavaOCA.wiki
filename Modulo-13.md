@@ -98,13 +98,22 @@ Si tratamos la excepción podemos mostrar al usuario final un mensaje más amiga
 
 ![](http://www.mentoringit.com.mx/uploads/tutorial/50/9f9511feddc001c8255c7df8e4491abf.png)
 
+
+### Mejores prácticas
+
+* Detectar la excepción lanzada real, no la excepción o superclase throwable.
+* Examine la excepción de averiguar el problema exacto por lo puede recuperar limpiamente.
+* No es necesario para coger todas las excepciones.
+   - Un error de programación no deben recibir manejado. Debe ser fijo.
+   - Pregúntese: "¿Esta Excepción representan el comportamiento que quiero que el programa se recupere?"
+
 ###Resumen de los tipos de excepción
 
 Un Throwable es un tipo especial de objeto Java:
 
 * Sólo un tipo de objeto se utiliza como argumento en una cláusula catch
-* Sólo tipo de objeto que puede ser "arrojado" al método de llamada
-* Tiene dos subclases:
+* Sólo un tipo de objeto que puede ser "arrojado" al método de llamada
+* Tiene Throwable dos subclases:
   - Error 
      - Se emite automáticamente al método de llamada si se crea
   - Excepción
