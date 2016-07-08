@@ -5,12 +5,10 @@
 
 ##Objectives
 
-After completing this lesson, you should be able to:
-
-* Create a constructor
-* Use access modifiers
-* Describe the purpose of encapsulation
-* Implement encapsulation in a class
+* Crear un constructor
+* Uso modificadores de acceso
+* Describir el propósito de encapsulación
+* Implementar encapsulado en una clase
 
 ![](https://snag.gy/zb9ehr.jpg)
 
@@ -47,7 +45,7 @@ public class Shirt {
    private char colorCode = 'U';
    public double price = 0.0; // Default price all items
    // This constructor takes one argument
-   
+
    public Shirt(char colorCode ) {
       setColorCode(colorCode);
    }
@@ -66,7 +64,7 @@ public class ShirtTest {
 }
 ```
 
-### Toda Clase tiene su *Default Constructor* 👀 
+### Toda Clase tiene su *Default Constructor* 👀
 
 ```java
 public class Shirt {
@@ -75,9 +73,9 @@ public class Shirt {
     public Shirt() {
       // You could add some default processing here
     }
-    
+
     // This constructor takes one argument
-    public Shirt(char colorCode ) { 
+    public Shirt(char colorCode ) {
         setColorCode(colorCode);
     }
 
@@ -117,4 +115,3 @@ La encapsulación protege los datos:
    - Tipo de datos del campo es irrelevante para el método de la persona que llama.
    - Clase se puede cambiar siempre y cuando la interfaz sigue siendo igual.
 * Al fomentar el buen diseño orientado a objetos
-
