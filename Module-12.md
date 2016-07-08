@@ -165,9 +165,89 @@ Ahora sí podemos invocar todos los métodos de Manager sobre m.  ¿Cómo sabemo
       }
   ```
 
-### Superclase Object
+### Interfaces
 
-Toda clase en Java hereda de la clase Object. Ésta no requiere ser indicada en forma explícita. Esto permite que podamos agrupar en forma genérica elementos de cualquier clase. En esta clase hay métodos como equals() y toString() que en la mayoría de loa casos conviene sobremontar. ver documentación de clase Object.
+Teniendo una evolucion del sistema podriamos encontrar el siguiente escenario
+
+![](https://snag.gy/rH7WVM.jpg)
+
+Si la tienda de Duke comenzar a vender el gadgets de camping modelaria con el mismo principio una superclase completamente diferente llamada
+_Outdoors_, con su propio conjunto de subclases, Tent(tienda), Estufa portatil, estufa fuel (por ejemplo  getWeight () como un método de  Outdoors).
+
+En este escenario, puede haber algunas clases de cada jerarquía que tienen algo en común.
+
+Por ejemplo, el elemento de Shirt de tipo Clothing  no se puede ser devoltas a las tiendas (ya que se hace a mano para cada persona particular); tampoco lo es posible devolver la estufa de combustible en la jerarquía _Outdoors_. Todos los demás elementos si son retornable.
+
+### ¿Cómo puede ser modelado?
+
+Aquí hay algunas cosas a tener en cuenta:
+
+* Una nueva superclase no funcionaria ya que una clase sólo puede extender una superclase, y todos los artículos actualmente se extiende de _Outdoors_  o de _Clothing_.
+
+* Un nuevo campo denominado isRetornable se podria añadir a cada clase, se podría utilizar para determinar si un artículo pueden ser devueltos. Esto  solicionaria el modelo posiblemente, pero entonces no hay ningún tipo de referencia único para pasar a un método que inicia o procesa una devolución.(quiza si forzamos a que el constructor siempre "forzar" la inicializacion al memento de una nueva instancia de esta bandera y nunca mas programaticamente se cambie... pero eso no es la solucion mas inteligente :confused:)
+
+* Un tipo especial de llamado a una interfaz que puede ser implementado por cualquier clase. Este tipo de interfaz a continuación, se puede utilizar para pasar una referencia de cualquier clase que lo implementa.
+
+![](https://snag.gy/FxsGUr.jpg)
+
+### La Implementacion
+
+![](https://snag.gy/A6h7D5.jpg)
+
+El código de este ejemplo se muestra la interfaz _Returnable_ (retornable) y la clase Shirt.
+
+Solo se muestran los métodos constructor y el doReturn().
+
+En esta implementación, retornable proporciona un marcador para indicar que el artículo se puede volver, y se asegura de que el desarrollador de la camisa debe implementar el método doReturn().
+
+El método doReturn() devuelve una cadena que describe las condiciones para la devolución del artículo.
+
+![](https://snag.gy/Ky34HR.jpg)
+
+Algunos de los mejores ejemplos de la herencia y la utilidad de la interfaz y los tipos abstractos se pueden encontrar en la API de Java.
+
+Por ejemplo, la clase ArrayList se extiende clase AbstractList, que a su vez se extiende AbstractCollection.
+
+AbstractCollection implementa la interfaz de List, lo que significa que ArrayList también implementa la interfaz de lista.
+
+Para utilizar el ArrayList como una lista, utilice la interfaz de List como el tipo de referencia.
+
+## El Objeto object
+
+Todas las clases tienen en la parte superior de su jerarquía de la clase Object.
+
+Es tan importante para el funcionamiento de Java que todas las clases que no se extienden explícitamente otra clase de objetos se extienden de forma automática.
+
+Así que todas las clases de objetos tienen en la raíz de su jerarquía. Esto significa que todas las clases tienen acceso a los métodos de objeto. Al ser la raíz de la jerarquía de objetos, el objeto no tiene muchos métodos únicos muy básicas que todos los objetos deben tener.
+
+Un método interesante es el método toString (). El método Object toString()  proporciona información muy básica sobre el objeto; en general, las clases se reemplace el método toString () para proporcionar una salida más útil.
+
+El System.out.println() utiliza el método toString() en un objeto que se le pasa a la salida de una representación de cadena.
+
+
+Todos los objetos tienen un método toString () porque existe en la clase Object.
+
+Pero el metodo toString() puede devolver resultados muy diferentes en función de si o no que el método
+haya sido sobreEscrito.
+
+En el ejemplo de la diapositiva, toString () es llamado (a través del Método println ()  de System.out) en cuatro objetos:
+
+* Un objeto del objeto: Este llama al método toString () de la clase base. Devuelve el
+nombre de la clase (java.lang.Object), un símbolo @, y un hash del objeto (una única
+número asociado con el objeto.
+
+* Un objeto StringBuilder: Este llama al método toString () en el objeto StringBuilder.
+StringBuilder reemplaza el método toString () que hereda de Object para devolver una
+Cadena objeto del conjunto de caracteres que está representando.
+
+* Un objeto de tipo En primer lugar, una clase de prueba: En primer lugar es una clase con ningún código, por lo que el toString ()
+método llamado es el que se hereda de la clase Object.
+
+* Un objeto de tipo II, una prueba de clase: Segundo es una clase con un método llamado
+toString (), por lo que este método reemplazado será la que se llama.
+
+Hay un caso para la re-aplicación del método getDescription() utilizado por la clases Shirt
+para sustituido en su lugar un método toString ().
 
 
 
