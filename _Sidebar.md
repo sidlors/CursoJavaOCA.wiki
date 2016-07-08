@@ -32,7 +32,7 @@
 
 * Día 6
   + [Segundo Simulador](Simulador2) :question: 
-  + [Lesson 13](Modulo-13)
+  + [Lesson 13](Modulo-13) 📝 
   + [Lesson 14](Modulo-14)
   + [Practice 6](Practice-6) :computer: 
 
