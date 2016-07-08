@@ -27,7 +27,7 @@
 * Día 5
   + [Primer Simulador](Simulador1) :question: 
   + [Lesson 11](Modulo-11) 📝 
-  + [Lesson 12](Module-12)
+  + [Lesson 12](Module-12) 📝 
   + [Practice 5](Practice-5) :computer: 
 
 * Día 6
