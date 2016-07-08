@@ -98,4 +98,19 @@ Si tratamos la excepción podemos mostrar al usuario final un mensaje más amiga
 
 ![](http://www.mentoringit.com.mx/uploads/tutorial/50/9f9511feddc001c8255c7df8e4491abf.png)
 
-Conclusión: Las excepciones nos permiten tratar de forma adecuada los comportamientos inesperados que nuestro programa pueda presentar en tiempo de ejecución.  Siempre que tratemos una excepción se debe enviar a log o a consola el detalle de la excepción. 
+###Resumen de los tipos de excepción
+
+Un Throwable es un tipo especial de objeto Java:
+
+* Sólo un tipo de objeto se utiliza como argumento en una cláusula catch
+* Sólo tipo de objeto que puede ser "arrojado" al método de llamada
+* Tiene dos subclases:
+  - Error 
+     - Se emite automáticamente al método de llamada si se crea
+  - Excepción
+     - Debe ser lanzado explícitamente al método de llamada
+O
+     - Atrapados usando un bloque intento de captura
+     - Tiene una RuntimeException subclase que se lanza de forma automática para el método de llamada
+
+Las excepciones nos permiten tratar de forma adecuada los comportamientos inesperados que nuestro programa pueda presentar en tiempo de ejecución.  Siempre que tratemos una excepción se debe enviar a log o a consola el detalle de la excepción. 
