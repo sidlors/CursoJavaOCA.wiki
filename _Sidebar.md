@@ -42,6 +42,7 @@
   + [Patrones de Diseño](Patrones)
   + [Spring](Spring)
   + [Hibernate ORM](Hibernate)
+  + [Simulador final en Ingles](SimuladorFinal)
 
 * [Apendice A Bibliografia](Apendice-A-(Bibliografia))
 * [Apendice B Palabras Reservadas](ApendiceB)
