@@ -1,6 +1,6 @@
-##Fundamentals of the Java™ Programming Language
+## Fundamentals of the Java™ Programming Language
 
-##1.- Presentacion
+## 1.- Presentacion
 
 Presentación de los participantes
 
@@ -14,16 +14,16 @@ Presentación de los participantes
 * ¿Qué es lo que te gustaría saber?
 
 
-###Apuntate!! :notebook: 
+### Apuntate!! :notebook: 
 
 [Apuntate en la lista del grupo](https://gist.github.com/sidlors/40b532aa168561931b8f52766e57f933)
 
 
-###La importancia de una certificacion
+### La importancia de una certificacion
 
 ![](http://empleosti.la/blog/wp-content/uploads/2015/09/3razonesparaCertificarteTI.png)
 
-###2.- Objetivos Del Curso 
+### 2.- Objetivos Del Curso 
  
 Al terminar el curso, serás capaz de:
   
@@ -35,7 +35,7 @@ Al terminar el curso, serás capaz de:
 
 * Implementar la tecnología Intermedia Java  y los conceptos orientados al objeto (OO) en  programas de la tecnología de Java
 
-##3.- Calendario
+## 3.- Calendario
 
 ### Day One
 * – Lesson 1: Introduction
@@ -72,7 +72,7 @@ Al terminar el curso, serás capaz de:
 * – Lesson 14: The Big Picture
 * - Practica 4 (Mejora)
 
-##4.- Metodologia de Este Curso
+## 4.- Metodologia de Este Curso
 
 1. Teoria
 1. Participacion
