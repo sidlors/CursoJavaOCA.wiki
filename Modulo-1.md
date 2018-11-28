@@ -1,4 +1,4 @@
-###Historia
+### Historia
 
 Java es un lenguaje de programación orientado a objetos desarrollado por Sun Microsystems a principio de los años 90´s.
 
@@ -11,9 +11,9 @@ En un principio se consideraba C++ como lenguaje a utilizar, pero tanto Gosling 
 ![](http://dantri.vcmedia.vn/Uploaded/2011/03/29/james-gosling-java-1.jpg)
 
 
-#Características de Java
+# Características de Java
 ## 1 Orientado a objetos 
-###Programación Procedural VS POO 
+### Programación Procedural VS POO 
 El lenguaje de programación Java es un lenguaje de programación orientado a objetos (POO), uno de los principales objetivos del programador Java es la creación de objetos, piezas de código autónoma, que puede interactuar con otros objetos para resolver un problema. POO se inició con la Simula-67 lenguaje de programación en 1967, y ha dado lugar a lenguajes de programación tales como C ++, en la que el lenguaje de programación Java se basa libremente.
 
 ![](https://snag.gy/T0XqQE.jpg)
@@ -33,7 +33,7 @@ El diagrama ilustra el enfoque de un programa orientado a objetos en los objetos
 
 ![](https://snag.gy/gplBLT.jpg)
 
-##2. Distribuido 
+## 2. Distribuido 
 
 ![](https://snag.gy/fX4dkj.jpg)
 El lenguaje de programación Java es un lenguaje distribuido debido a que el lenguaje proporciona soporte para las tecnologías de red distribuidos, como invocación de método remoto (RMI), CORBA (CORBA), y Universal Resource Locator (URL).
@@ -45,7 +45,7 @@ Nota: Los términos de **tecnología Java y lenguaje de programación Java** no 
 
 La tecnología Java se refiere a una familia de productos de tecnología Java de los cuales el lenguaje de programación es sólo una parte.
 
-##3. Simple
+## 3. Simple
 
 * Se utilizan referencias  en lugar de punteros de memoria.
 * Un tipo de datos booleano puede tener un valor de true o falso.
@@ -56,11 +56,11 @@ El lenguaje de programación Java es simple porque los diseñadores eliminan alg
 En su lugar, el lenguaje de programación Java sólo se permite a los programadores para manipular objetos usando las referencias a objetos. El lenguaje de programación también se usa una función llamada a un recolector de basura para
 supervisar y quitar objetos que ya no se hace referencia. Otra característica que hace que el Java lenguaje de programación simple es que un booleano de Java sólo puede tener un valor verdadero o falso, a diferencia algunos otros idiomas, donde booleano está representada por 0 y 1.
 
-##4. Multihilado. 
+## 4. Multihilado. 
 
 ![](https://snag.gy/nQPU6V.jpg)
 
-##5. Seguro
+## 5. Seguro
 
 ![](https://snag.gy/zpUwiZ.jpg)
 
@@ -72,7 +72,7 @@ de una manera que otra persona que recibe el código puede verificar la legitimi
 • Prohibición de la manipulación de la memoria mediante el uso de punteros
 La imagen ilustra cómo los programas de tecnología Java están asegurados al no permitir que el código no válido para ejecutar en un ordenador.
 
-##6. Plataforma-independiente
+## 6. Plataforma-independiente
 
 ![](https://snag.gy/Oeqm2v.jpg)
 
@@ -96,7 +96,7 @@ Utilizar la Plataforma de Java, componentes de la edición estándar SDK
 
 ![](http://www.doc.ic.ac.uk/project/examples/2012/163/g1216315/web/img/oop/compare.jpg)
 
-##Entorno de Desarrollo Integrado (IDE).
+## Entorno de Desarrollo Integrado (IDE).
 
 Un entorno de desarrollo integrado, es un entorno de programación que ha sido empaquetado como un programa de aplicación, es decir, consiste al menos de un editor de código, un compilador, un depurador y un constructor de interfaz gráfica (GUI).
 
@@ -110,6 +110,6 @@ Algunos ejemplos de entornos integrados de desarrollo (IDE) son los siguientes:
 * JBuilder de Borland
 * JDeveloper de Oracle
 
-##El path Oracle Java
+## El path Oracle Java
 
 ![](http://snag.gy/0mHAi)
